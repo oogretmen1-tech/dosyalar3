@@ -7,3 +7,4 @@
 - boyama-cilek-canta-ucak-cicek-elma-kedi.jpg: Siyah beyaz altı boyama çizimi (29 Aralık 2026)
 - kurdeleler-bes-renk.jpg: Eşit boyda beş renkli kurdele (29 Aralık 2026)
 - yeni-yil-kardan-adam-balonlar.jpg: Kız ve erkek çocuk, balon tutan kardan adam (29 Aralık 2026)
+- ccc-maskesi-kiz-yuz.jpg: "Ççç" diyen kız çocuğu yüz maskesi, kesme çizgili (29 Aralık 2026)
