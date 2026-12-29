@@ -22,7 +22,7 @@ Klasörü kopyala, içinde çalıştır (python3, playwright, pillow, fonttools,
 8. Sayma ve tahmin sayfalarında nesneler beşerli, düzenli sıralarda durur; dağınık olmaz.
 9. Kısa, tek cümlelik yönerge. İki nokta kullanılmaz.
 10. Fasikül en fazla 25 sayfa, matematik 3 sayfa. Hafızadaki daha yeni tarihli karar her zaman önce gelir.
-11. Kapakta tek, şaşırtıcı bir fikir; çocuklar hareketli ve neşeli; doygun renk.
+11. Kapakta tek, şaşırtıcı bir fikir; çocuklar hareketli ve neşeli; doygun renk. Kitapçığın kapak resmi fasikülünkiyle aynı olmaz: aynı çocuklar, okumayla ilgili ayrı bir sahne (Hasan, 29 Aralık 2026).
 
 ## Paylaşım (hepsi KAYDIRMALI GÖNDERİ, Reels yok)
 - 4:5 (1080x1350), en çok 10 kare: Metricool otomatik paylaşımda 10'dan fazlasını almaz.
