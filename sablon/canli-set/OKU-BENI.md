@@ -1,0 +1,36 @@
+# Canlı set kalıpları (29 Aralık 2026, Ç sesinde Hasan Tutuş onayladı)
+
+B sesinden itibaren her fasikül, okuma kitapçığı ve Harf Atölyesi (el işi) seti bu kalıptan üretilir. Bitmiş örnek: `fasikul/cc-sesi-fasikul.pdf`, `okuma-kitapcigi/okuma-kitapcigi-16-…-cc.pdf`, `harf-atolyesi/1-sinif-cc-harfi-el-isi.pdf`. Önce bu üçünü sayfa sayfa aç, aynı kalitede yap. Metni, kelimeyi, resmi, ana fikri ve çerçeve rengini kopyalama; yalnızca düzeni al.
+
+## Kullanım
+Klasörü kopyala, içinde çalıştır (python3, playwright, pillow, fonttools, shapely, brotli).
+- `fasikul.py` + `fasikul_yeni.py`: 25 sayfalık fasikül (`fasikul.pdf`). `kitapcik-metin.pdf`: kitapçığın düz yazı metin sayfası örneği (`kit`).
+- `el_isi.py`: 17 sayfalık el işi seti.
+- `afis.py`: fasikül afişi (kumaş). `afis_kitapcik_el_isi.py`: kitapçık (ahşap kitaplık) ve el işi (kesme kâğıdı) afişleri. `kareler.py`: tek sayfalık kareler (`tek`) ve son kare (`son`).
+- `resim_canlandir.py`: `f(kaynak, hedef, kutu, vib, con, up)`; Hasan'ın resimlerini ten rengini bozmadan canlandırır.
+- Harf yolları: `cyol` yalnızca ç içindir. Yeni ses için MEB Şekil 2 tablosuna göre (dosyalar2/gorseller/meb-harf-tablosu) yeni yol yaz, hamle ve ok sırasını kontrol et.
+- `im/` resimleri örnektir; yeni sesin resimleri arşivden ya da Hasan'dan gelir.
+
+## Sayfa kuralları
+1. Bütün sayfalar aynı canlı düzende; içlerinde eski, silik, küçük yazılı sayfa kalmaz.
+2. Altta boşluk kalmaz: yazı, kutu ve satırlar sayfayı doldurur. Taşma da olmaz (betik "tasma []" yazmalı).
+3. Metin sayfası: resim üstte büyük, başlık ortada, metin büyük punto. Metin yazma sayfasında metin satırların üstünde; altında başlık için ortada kısa bir satır ve cümle sayısı kadar satır.
+4. Okuduğunu anlama: biri yazılı cevaplı (4 soru, 4 satır), biri resimle cevaplı (4 soru, 3'er resim). Sorular doğal olur, bu sayfalarda soru işareti kullanılır.
+5. "Sesi tanıyalım" sayfasında altı boyama resmi vardır; sesi olanlar boyanır.
+6. Harf yazma: büyük, içi boyanabilir, oklu ve numaralı harf; iki dolu noktalı satır, sonra azalan, sonra yalnız ilk harf.
+7. Hece ve kelimeler büyük; heceler sırayla mavi, kırmızı, siyah (dördüncü yeşil). Hece altına tünel çizilmez.
+8. Sayma ve tahmin sayfalarında nesneler beşerli, düzenli sıralarda durur; dağınık olmaz.
+9. Kısa, tek cümlelik yönerge. İki nokta kullanılmaz.
+10. Fasikül en fazla 25 sayfa, matematik 3 sayfa. Hafızadaki daha yeni tarihli karar her zaman önce gelir.
+11. Kapakta tek, şaşırtıcı bir fikir; çocuklar hareketli ve neşeli; doygun renk.
+
+## Paylaşım (hepsi KAYDIRMALI GÖNDERİ, Reels yok)
+- 4:5 (1080x1350), en çok 10 kare: Metricool otomatik paylaşımda 10'dan fazlasını almaz.
+- 1. kare afiş, 2-9 birer tam sayfa, 10. kare bütün sayfalar + "Kaydet, zümrene gönder".
+- Fasikül afişi kumaş ve dikiş, kitapçık ahşap kitaplık ve harf küpleri, el işi kesme kâğıdı. Üçü birbirine benzemez. Renkler her seste değişir.
+- Fasikülde iki matematik karesi "Matematik de içinde" şeridiyle.
+- Müzik konmaz; Hasan paylaşımdan sonra Instagram'da kendisi ekler.
+- Örnek kareler: `gonderi/cc-sesi-fasikul` (canli-kumas-01, canli-02…10), `gonderi/okuma-kitapcigi-16`, `gonderi/cc-harfi-el-isi` (canli-01…10).
+
+## Resimler
+Resim gerekiyorsa işe başlar başlamaz promptları Hasan'a gönder: kapak, iki metin sahnesi, altı nesnelik siyah beyaz boyama tablosu, el işi maskesi. İngilizce, tek parça, canlı doygun renk. Ç'nin promptları örnek: `prompt/`.
