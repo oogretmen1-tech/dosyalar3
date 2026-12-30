@@ -214,5 +214,137 @@
    "Zili çalar saat sandı."
   ],
   "resim": "g3-z.jpg"
+ },
+ {
+  "harf": "ç",
+  "ad": "Çilli Çita",
+  "renk": "p",
+  "satir": [
+   "Çilli çita çorba içti,",
+   "Çorba sıcak, ağzı pişti.",
+   "Çatal attı, kaşık kaçtı,",
+   "Çilli çita çeşme açtı."
+  ],
+  "resim": "g4-c2.jpg"
+ },
+ {
+  "harf": "b",
+  "ad": "Berber Bekir",
+  "renk": "t",
+  "satir": [
+   "Bıyıklı berber Bekir,",
+   "Tarağı bana getir.",
+   "Bir bıyık, bir de bukle,",
+   "Bekle berber, beni bekle."
+  ],
+  "resim": "h-b.jpg"
+ },
+ {
+  "harf": "g",
+  "ad": "Geveze Güvercin",
+  "renk": "y",
+  "satir": [
+   "Geveze güvercin güldü,",
+   "Gözlüğü göle gömüldü.",
+   "Geyik gözlüğü taktı,",
+   "Göle bakıp göz kırptı."
+  ],
+  "resim": "g4-g.jpg"
+ },
+ {
+  "harf": "c",
+  "ad": "Cici Civciv",
+  "renk": "o",
+  "satir": [
+   "Cici civciv cıvıl cıvıl,",
+   "Camın önü ışıl ışıl.",
+   "Cevizi gördü, coştu,",
+   "Can'ın cebine koştu."
+  ],
+  "resim": "h-c.jpg"
+ },
+ {
+  "harf": "ş",
+  "ad": "Şaşkın Şakir",
+  "renk": "m",
+  "satir": [
+   "Şaşkın Şakir şaştı,",
+   "Şapkası başını aştı.",
+   "Şemsiyeyi şapka sandı,",
+   "Şıp şıp yağmurda ıslandı."
+  ],
+  "resim": "h-s.jpg"
+ },
+ {
+  "harf": "p",
+  "ad": "Pofuduk Pamuk",
+  "renk": "g",
+  "satir": [
+   "Pofuduk kedi Pamuk,",
+   "Patisi yumuk yumuk.",
+   "Pat pat perdeye tırmandı,",
+   "Perdeyi peynir sandı."
+  ],
+  "resim": "h-p.jpg"
+ },
+ {
+  "harf": "h",
+  "ad": "Haylaz Horoz",
+  "renk": "y",
+  "satir": [
+   "Haylaz horoz hopladı,",
+   "Hemen havuç topladı.",
+   "Havucun hepsi bitti,",
+   "Hop, hamağa gitti."
+  ],
+  "resim": "h-h.jpg"
+ },
+ {
+  "harf": "v",
+  "ad": "Veli ile Vapur",
+  "renk": "t",
+  "satir": [
+   "Veli vapurda vişne yedi,",
+   "Vişne suyu üstüne değdi.",
+   "Vapur öttü, vuuu dedi,",
+   "Veli vapura vişne verdi."
+  ],
+  "resim": "g4-v.jpg"
+ },
+ {
+  "harf": "ğ",
+  "ad": "Oğlak ile Yağmur",
+  "renk": "o",
+  "satir": [
+   "Yağmur yağdı dağa, bağa,",
+   "Oğlak sığındı ağaca.",
+   "Eğri büğrü dala değdi,",
+   "Dal oğlağa boyun eğdi."
+  ],
+  "resim": "g4-g2.jpg"
+ },
+ {
+  "harf": "f",
+  "ad": "Fındık Faresi Fikri",
+  "renk": "p",
+  "satir": [
+   "Fındık faresi Fikri,",
+   "Fıstık yemekmiş fikri.",
+   "Fırına girdi fır fır,",
+   "Fıstık çıktı çıtır çıtır."
+  ],
+  "resim": "h-f.jpg"
+ },
+ {
+  "harf": "j",
+  "ad": "Jimnastikçi Jale",
+  "renk": "m",
+  "satir": [
+   "Jale jimnastik yapar,",
+   "Pijamayla takla atar.",
+   "Jaguar jöleye basar,",
+   "Japon balığı ona bakar."
+  ],
+  "resim": "g4-j.jpg"
  }
 ]
