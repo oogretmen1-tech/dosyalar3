@@ -1,11 +1,12 @@
 import base64,subprocess,sys,json
 from PIL import Image
 from playwright.sync_api import sync_playwright
-im=Image.open('/mnt/user-data/uploads/4c111a5e-image.jpg').convert('RGB')
 X=[21,430,839];Y=[21,427]
-for i,n in enumerate(['a','n','e','t','i','l']):
+for g,f,L in [(1,'/mnt/user-data/uploads/4c111a5e-image.jpg','a n e t i l'),(2,'g2-temiz.png','o k u r i2 m')]:
+  im=Image.open(f).convert('RGB')
+  for i,n in enumerate(L.split()):
     x,y=X[i%3],Y[i//3]; p=im.crop((x+5,y+3,x+383,y+381)).resize((1000,1000),Image.LANCZOS); p.save('q.png')
-    subprocess.run(f'convert q.png -modulate 100,106 -sigmoidal-contrast 1.4x55% -unsharp 0x1.4+0.6 -quality 92 g1-{n}.jpg',shell=True,check=True)
+    subprocess.run(f'convert q.png -modulate 100,106 -sigmoidal-contrast 1.4x55% -unsharp 0x1.4+0.6 -quality 92 g{g}-{n}.jpg',shell=True,check=True)
 css=open('/root/k/dosyalar2/gorseller/meb-harf-tablosu/okul-yazisi.css').read()
 u=lambda f:'data:image/jpeg;base64,'+base64.b64encode(open(f,'rb').read()).decode()
 T=json.load(open('tekerlemeler.json'))

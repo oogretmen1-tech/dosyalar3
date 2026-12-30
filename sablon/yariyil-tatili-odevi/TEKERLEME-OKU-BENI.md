@@ -39,3 +39,10 @@ u Uslu Kuzu: Uslu kuzu uyudu, / uykusunda bulut buldu. / Bulut uçtu, kuzu uçtu
 r Robot Rıza: Renkli robot Rıza, / rampadan iner hızla. / Rüzgâr ters eser, / robot tır tır titrer.
 ı Işıl'ın Ihlamuru: Işıl ılık ıhlamur aldı, / yarısı fincanda kaldı. / Islak kırlangıç yaklaştı, / kalanı kırlangıçla paylaştı.
 m Mert'in Mandalı (yukarıda)
+KURAL (Hasan, 30 Aralık 22.15): tekerlemelerde HER SATIR büyük harfle başlar. Geçerli metin her zaman tekerlemeler.json. İnek tekerlemesi "İkiz İnekler" olarak yenilendi. 2-5. sayfalar hazır.
+3. grup (prompt harf-tekerlemelerim/tekerleme-3-grup-resim.txt; sıra ü s ö y d z):
+ü Üç Ördek (yukarıda) · d Dört Dut (yukarıda)
+s Sarı Sincap: Sarı sincap simit sattı, / Susamını suya attı. / Sazan suda susam yuttu, / Sincap simidi unuttu.
+ö Örümcek Ömer: Örümcek Ömer önlük ördü, / Önlüğü önce öküz gördü. / Öküz önlüğü önüne taktı, / Örümcek ona övgüyle baktı.
+y Yeşil Yengeç: Yeşil yengeç yumağa dayandı, / Yumak yoldan yuvarlandı. / Yengeç yan yan yürüdü, / Yün yumak yolda büyüdü.
+z Zıpır Zebra: Zıp zıp zebra zıpladı, / Zile bastı, zil zırladı. / Zürafa zor uyandı, / Zili çalar saat sandı.

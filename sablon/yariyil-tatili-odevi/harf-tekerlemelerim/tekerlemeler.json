@@ -5,9 +5,9 @@
   "renk": "t",
   "satir": [
    "Aç ayı armut aradı,",
-   "aradı, ağaca dayandı.",
+   "Aradı, ağaca dayandı.",
    "Ağaç bir anda sallandı,",
-   "armut alnında paralandı."
+   "Armut alnında paralandı."
   ],
   "resim": "g1-a.jpg"
  },
@@ -17,7 +17,7 @@
   "renk": "y",
   "satir": [
    "Nar nar üstünde,",
-   "nane nar altında.",
+   "Nane nar altında.",
    "Nuri nar verdi nineye,",
    "Nalan nane verdi nineye."
   ],
@@ -29,9 +29,9 @@
   "renk": "o",
   "satir": [
    "Eşek elekle un eler,",
-   "eledikçe eğlenir, güler.",
+   "Eledikçe eğlenir, güler.",
    "Eler eler, un biter,",
-   "eşek evine geri gider."
+   "Eşek evine geri gider."
   ],
   "resim": "g1-e.jpg"
  },
@@ -41,21 +41,21 @@
   "renk": "m",
   "satir": [
    "Tonton tırtıl tıkır tıkır,",
-   "taze yaprak kıtır kıtır.",
+   "Taze yaprak kıtır kıtır.",
    "Tırmandı dala pıtır pıtır,",
-   "doydu, güldü kıkır kıkır."
+   "Doydu, güldü kıkır kıkır."
   ],
   "resim": "g1-t.jpg"
  },
  {
   "harf": "i",
-  "ad": "İki İnek",
+  "ad": "İkiz İnekler",
   "renk": "p",
   "satir": [
-   "İki inek ip atladı,",
-   "ip ineğe takıldı.",
-   "İncecik ipi çekince",
-   "iki inek yere yığıldı."
+   "İkiz inek, iki inek,",
+   "İkisi de benek benek.",
+   "İp ineğe, inek ipe",
+   "Takıldı, düştüler yere."
   ],
   "resim": "g1-i.jpg"
  },
@@ -65,10 +65,82 @@
   "renk": "g",
   "satir": [
    "Lüle lüle laleler,",
-   "leylek Leyla'yı bekler.",
+   "Leylek Leyla'yı bekler.",
    "Leyla lokum getirince",
-   "leylek lak lak eder, güler."
+   "Leylek lak lak eder, güler."
   ],
   "resim": "g1-l.jpg"
+ },
+ {
+  "harf": "o",
+  "ad": "Obur Boğa",
+  "renk": "t",
+  "satir": [
+   "Obur boğa otobüste",
+   "On omlet yedi üst üste.",
+   "Son omlet yola uçtu,",
+   "Boğa omlete koştu."
+  ],
+  "resim": "g2-o.jpg"
+ },
+ {
+  "harf": "k",
+  "ad": "Kirpi Kerim",
+  "renk": "o",
+  "satir": [
+   "Kirpi Kerim kek kesti,",
+   "Kekin kokusu köye esti.",
+   "Kırk karınca kokladı,",
+   "Keki kutuda sakladı."
+  ],
+  "resim": "g2-k.jpg"
+ },
+ {
+  "harf": "u",
+  "ad": "Uslu Kuzu",
+  "renk": "m",
+  "satir": [
+   "Uslu kuzu uyudu,",
+   "Uykusunda bulut buldu.",
+   "Bulut uçtu, kuzu uçtu,",
+   "Uyandı, uykusu kaçtı."
+  ],
+  "resim": "g2-u.jpg"
+ },
+ {
+  "harf": "r",
+  "ad": "Robot Rıza",
+  "renk": "y",
+  "satir": [
+   "Renkli robot Rıza,",
+   "Rampadan iner hızla.",
+   "Rüzgâr ters eser,",
+   "Robot tır tır titrer."
+  ],
+  "resim": "g2-r.jpg"
+ },
+ {
+  "harf": "ı",
+  "ad": "Işıl'ın Ihlamuru",
+  "renk": "g",
+  "satir": [
+   "Işıl ılık ıhlamur aldı,",
+   "Yarısı fincanda kaldı.",
+   "Islak kırlangıç yaklaştı,",
+   "Kalanı kırlangıçla paylaştı."
+  ],
+  "resim": "g2-i2.jpg"
+ },
+ {
+  "harf": "m",
+  "ad": "Mert'in Mandalı",
+  "renk": "p",
+  "satir": [
+   "Mert mavi mandal aldı,",
+   "Mandal minderde kaldı.",
+   "Mandal mindere battı,",
+   "Mert mindere zor yattı."
+  ],
+  "resim": "g2-m.jpg"
  }
 ]
