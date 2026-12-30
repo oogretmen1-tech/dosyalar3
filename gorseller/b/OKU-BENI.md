@@ -1,0 +1,14 @@
+# B sesi görselleri (Hasan üretti, 30 Aralık 2026)
+
+Tema: BASKETBOL (Hasan seçti). B'de balon teması yok.
+
+- kapak-basketbol.jpg : B fasikülünün kapak sahnesi (üstü başlık için boş)
+- metin-basket.jpg : okuduğunu anlama metninin resmi (Berk yeşil, Ela kırmızı tişörtlü)
+
+Metin önerisi ("Kırmızı Balon" yerine; Hasan'a gösterildi, son sözü ön izlemede söyler):
+
+Basket
+Berk ile Ela basketbol oynadı. Berk basket atamadı, üzüldü. Ela ona yardım etti. Berk yine denedi. Sonunda basket oldu. İkisi de mutlu oldu.
+
+P harfi henüz verilmedi: "top" ve "pota" yazılmaz.
+El işi önerisi: hece yazılı toplar kesik potadan geçer, altta kelime olur.
