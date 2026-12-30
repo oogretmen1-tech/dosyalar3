@@ -1,0 +1,32 @@
+import base64,subprocess,sys,json
+from PIL import Image
+from playwright.sync_api import sync_playwright
+im=Image.open('/mnt/user-data/uploads/4c111a5e-image.jpg').convert('RGB')
+X=[21,430,839];Y=[21,427]
+for i,n in enumerate(['a','n','e','t','i','l']):
+    x,y=X[i%3],Y[i//3]; p=im.crop((x+5,y+3,x+383,y+381)).resize((1000,1000),Image.LANCZOS); p.save('q.png')
+    subprocess.run(f'convert q.png -modulate 100,106 -sigmoidal-contrast 1.4x55% -unsharp 0x1.4+0.6 -quality 92 g1-{n}.jpg',shell=True,check=True)
+css=open('/root/k/dosyalar2/gorseller/meb-harf-tablosu/okul-yazisi.css').read()
+u=lambda f:'data:image/jpeg;base64,'+base64.b64encode(open(f,'rb').read()).decode()
+T=json.load(open('tekerlemeler.json'))
+R={'t':('#0a7486','#d5f3f8'),'y':('#8a6400','#fff0a3'),'o':('#b85400','#ffe3bd'),'m':('#6a35b0','#e9dcfb'),'p':('#c2185b','#ffd9e8'),'g':('#1c7a3c','#d6f5d9')}
+def kart(k):
+    c,b=R[k['renk']]
+    return f'''<div class="k" style="--c:{c};--k:{b}"><img src="{u(k['resim'])}"><div class="m"><div class="h"><b>{k['harf']}</b><h2>{k['ad']}</h2></div><div class="s">{''.join(f'<p>{x}</p>' for x in k['satir'])}</div><div class="o"><i>1</i><i>2</i><i>3</i></div></div></div>'''
+Z=['#0b4fa0','#b3261e','#6a35b0','#1c7a3c','#c2185b','#0a7486','#b85400','#3a47b0','#1c7a3c','#b3261e']
+def sayfa(i,l): return f'<section class="a4" style="background:{Z[i]}"><p class="y"><span><b>1</b> Yavaş oku.</span><span><b>2</b> Biraz hızlan.</span><span><b>3</b> Takılmadan oku.</span><span>Daireyi boya.</span></p>{"".join(kart(k) for k in l)}<footer><span>Dijital Öğretmen · Hasan Tutuş · dijitalogretmen.org</span><b>{i+2}</b></footer></section>'
+st='''*{box-sizing:border-box;margin:0;padding:0}@page{size:A4;margin:0}.a4{width:210mm;height:297mm;padding:11mm 9mm 12mm;display:flex;flex-direction:column;gap:3.5mm;color:#14284a;overflow:hidden}
+.y{display:flex;justify-content:space-between;background:#fff;border-radius:4mm;padding:1.4mm 7mm;font-size:18px}.y b{color:#d9381e}
+.k{flex:1;min-height:0;background:var(--k);border:1.2mm solid #fff;border-radius:6mm;display:flex;align-items:center;gap:5mm;padding:0 3mm}.k img{width:73mm;height:73mm;border-radius:5mm;flex:none;display:block}
+.m{flex:1;height:73mm;display:flex;flex-direction:column;justify-content:space-between}.h{display:flex;align-items:center;gap:4mm}.h b{width:18mm;height:18mm;flex:none;border-radius:4mm;background:var(--c);color:#fff;font-size:49px;line-height:1;display:flex;align-items:center;justify-content:center}h2{color:var(--c);font-size:27px;font-weight:800;line-height:1.1}
+.s p{font-size:26px;line-height:1.36;white-space:nowrap}.o{display:flex;gap:4mm}.o i{font-style:normal;width:11mm;height:11mm;border-radius:50%;background:#fff;border:.8mm solid var(--c);color:var(--c);font-size:19px;display:flex;align-items:center;justify-content:center}
+footer{display:flex;justify-content:space-between;color:#fff;font-size:13px}'''
+P=[T[i:i+3] for i in range(0,len(T),3)]
+open('kitap.html','w').write(f'<!DOCTYPE html><html lang="tr"><meta charset="utf-8"><style>{css}</style><style>{st}</style><body>{"".join(sayfa(i,l) for i,l in enumerate(P))}</body></html>')
+with sync_playwright() as p:
+    br=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);g=br.new_page(viewport={'width':794,'height':1123},device_scale_factor=2)
+    g.goto('file:///root/t/kitap.html');g.wait_for_timeout(1000)
+    print(g.evaluate("[...document.querySelectorAll('.k')].map(e=>{let m=e.querySelector('.m');return [m.scrollHeight-m.clientHeight,Math.round(m.getBoundingClientRect().right-Math.max(...[...m.querySelectorAll('.s p')].map(q=>{let r=document.createRange();r.selectNodeContents(q);return r.getBoundingClientRect().right})))]})"))
+    g.pdf(path='harf-tekerlemelerim-ic.pdf',prefer_css_page_size=True,print_background=True)
+    g.add_style_tag(content='.a4{margin-bottom:20px}')
+    for i,e in enumerate(g.locator('.a4').all()): e.screenshot(path=f'son/kitapcik-{i+2:02d}.png')

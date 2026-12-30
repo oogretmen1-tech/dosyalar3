@@ -1,0 +1,74 @@
+[
+ {
+  "harf": "a",
+  "ad": "Aç Ayı",
+  "renk": "t",
+  "satir": [
+   "Aç ayı armut aradı,",
+   "aradı, ağaca dayandı.",
+   "Ağaç bir anda sallandı,",
+   "armut alnında paralandı."
+  ],
+  "resim": "g1-a.jpg"
+ },
+ {
+  "harf": "n",
+  "ad": "Nar ile Nane",
+  "renk": "y",
+  "satir": [
+   "Nar nar üstünde,",
+   "nane nar altında.",
+   "Nuri nar verdi nineye,",
+   "Nalan nane verdi nineye."
+  ],
+  "resim": "g1-n.jpg"
+ },
+ {
+  "harf": "e",
+  "ad": "Eşeğin Eleği",
+  "renk": "o",
+  "satir": [
+   "Eşek elekle un eler,",
+   "eledikçe eğlenir, güler.",
+   "Eler eler, un biter,",
+   "eşek evine geri gider."
+  ],
+  "resim": "g1-e.jpg"
+ },
+ {
+  "harf": "t",
+  "ad": "Tonton Tırtıl",
+  "renk": "m",
+  "satir": [
+   "Tonton tırtıl tıkır tıkır,",
+   "taze yaprak kıtır kıtır.",
+   "Tırmandı dala pıtır pıtır,",
+   "doydu, güldü kıkır kıkır."
+  ],
+  "resim": "g1-t.jpg"
+ },
+ {
+  "harf": "i",
+  "ad": "İki İnek",
+  "renk": "p",
+  "satir": [
+   "İki inek ip atladı,",
+   "ip ineğe takıldı.",
+   "İncecik ipi çekince",
+   "iki inek yere yığıldı."
+  ],
+  "resim": "g1-i.jpg"
+ },
+ {
+  "harf": "l",
+  "ad": "Lale ile Leylek",
+  "renk": "g",
+  "satir": [
+   "Lüle lüle laleler,",
+   "leylek Leyla'yı bekler.",
+   "Leyla lokum getirince",
+   "leylek lak lak eder, güler."
+  ],
+  "resim": "g1-l.jpg"
+ }
+]

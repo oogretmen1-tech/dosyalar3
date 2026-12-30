@@ -31,3 +31,11 @@ e Eşeğin Eleği: Eşek elekle un eler, / eledikçe eğlenir, güler. / Eler el
 t Tonton Tırtıl (yukarıda)
 i İki İnek: İki inek ip atladı, / ip ineğe takıldı. / İncecik ipi çekince / iki inek yere yığıldı.
 l Lale ile Leylek: Lüle lüle laleler, / leylek Leyla'yı bekler. / Leyla lokum getirince / leylek lak lak eder, güler.
+1. grup resimlendi, sayfa 2-3 hazır (harf-tekerlemelerim/kitap.py, tekerlemeler.json geçerli metindir; nar tekerlemesinin sonu "Nuri nar verdi nineye, / Nalan nane verdi nineye." oldu).
+2. grup (prompt harf-tekerlemelerim/tekerleme-2-grup-resim.txt; sıra o k u r ı m):
+o Obur Boğa: Obur boğa otobüste / on omlet yedi üst üste. / Son omlet yola uçtu, / boğa omlete koştu.
+k Kirpi Kerim: Kirpi Kerim kek kesti, / kekin kokusu köye esti. / Kırk karınca kokladı, / keki kutuda sakladı.
+u Uslu Kuzu: Uslu kuzu uyudu, / uykusunda bulut buldu. / Bulut uçtu, kuzu uçtu, / uyandı, uykusu kaçtı.
+r Robot Rıza: Renkli robot Rıza, / rampadan iner hızla. / Rüzgâr ters eser, / robot tır tır titrer.
+ı Işıl'ın Ihlamuru: Işıl ılık ıhlamur aldı, / yarısı fincanda kaldı. / Islak kırlangıç yaklaştı, / kalanı kırlangıçla paylaştı.
+m Mert'in Mandalı (yukarıda)
