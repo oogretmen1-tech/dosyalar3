@@ -9,6 +9,6 @@ with sync_playwright() as p:
 k,d,m,y=[R(f).pages for f in('kp.pdf','okuma-dikte.pdf','matematik.pdf','ucuncu.pdf')]
 print([len(x) for x in(k,d,m,y)])
 s=[k[0]]
-for i in range(10): s+=[y[i],d[i],m[i],y[10+i]]
-s+=[y[20],y[21],y[22]]
+for i in range(10): s+=[y[i],d[i],m[i],y[10+i]]+([y[20]] if i==4 else [y[21]] if i==9 else [])
+s+=[y[22]]
 w=PdfWriter(); [w.add_page(x) for x in s]; w.compress_identical_objects(); w.write('Yariyil-Tatili-Odevim.pdf'); print(len(s))

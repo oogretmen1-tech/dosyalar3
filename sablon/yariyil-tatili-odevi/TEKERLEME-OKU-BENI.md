@@ -89,3 +89,5 @@ Bekleyen 4 resim: tatil-odevi-resim-3-okuma.txt, 2x2 panel, sıra Karda Bir Ser�
 ## SON HÂL, HASAN "TAMAM" DEDİ (30 Aralık 2026, 22.52)
 44 sayfa: 1 kapak, 2-41 günler (günde 4 sayfa = arkalı önlü 2 kâğıt), 42-43 okuma baklavası, 44 belge. Baklavalar sona alındı ki kapaksız basınca her gün kendi 2 kâğıdında kalsın (42 sayfa, 21 kâğıt). Sayfa Seç'te kapak ve belge seçimden çıkarılabilsin.
 Siteye 10 Ocak 2027 paylaşımından önce, ön izleme ve "yükle" onayıyla yüklenir.
+
+DÜZELTME (30 Aralık 2026, 22.5x): Hasan baklavaların hafta sonlarında kalmasını istedi. Geçerli sıra: 1 kapak, 2-21 ilk hafta, 22 baklava (1. hafta), 23-42 ikinci hafta, 43 baklava (2. hafta), 44 belge. Bir üstteki "baklavalar sonda" notu geçersiz.
