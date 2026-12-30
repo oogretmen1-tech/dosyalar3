@@ -17,5 +17,5 @@ El işi önerisi: hece yazılı toplar kesik potadan geçer, altta kelime olur.
 ## B el işi: basketbol topu (Hasan'ın son sözü, 30 Aralık 2026 gece)
 "Benim formam" B'ye KONMAZ: Hasan forma ile B sesinin ilgisi olmadığını söyledi, top istedi. benim-formam.jpg yalnızca arşivde durur.
 Öneri "Basket at, oku": potanın çemberi çizgiden kesilir; hece yazılı toplar (ba be bı bi bo bö bu bü) arkadan yarıktan geçirilir, yanındaki parçayla kelime olur, çocuk okur ve yazar: ba+lık, be+bek, bi+ber, bo+ya, bu+lut, bü+yük, ba+kır, bo+ru. Bir top boş: çocuk kendi hecesini yazar.
-Resimler: basket-potasi.jpg hazır (Hasan üretti). basketbol-topu.jpg burada yoksa Hasan'dan iste.
+Resimler: basket-potasi.jpg hazır (Hasan üretti). basketbol-topu.jpg hazır (Hasan üretti): çoğaltılır, ortasına küçük beyaz yuvarlak konup hece okul yazısıyla yazılır; beyaz yuvarlak küçük kalsın, top can simidine benzemesin.
 Spor serisi: gorseller/harflerle-spor/OKU-BENI.md
