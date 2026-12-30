@@ -142,5 +142,77 @@
    "Mert mindere zor yattı."
   ],
   "resim": "g2-m.jpg"
+ },
+ {
+  "harf": "ü",
+  "ad": "Üç Ördek",
+  "renk": "t",
+  "satir": [
+   "Üç ördek gölde yüzdü,",
+   "Üçü üç balık süzdü.",
+   "Biri daldı, biri çıktı,",
+   "Üçüncüsü bize baktı."
+  ],
+  "resim": "g3-u2.jpg"
+ },
+ {
+  "harf": "s",
+  "ad": "Sarı Sincap",
+  "renk": "o",
+  "satir": [
+   "Sarı sincap simit sattı,",
+   "Susamını suya attı.",
+   "Sazan suda susam yuttu,",
+   "Sincap simidi unuttu."
+  ],
+  "resim": "g3-s.jpg"
+ },
+ {
+  "harf": "ö",
+  "ad": "Örümcek Ömer",
+  "renk": "y",
+  "satir": [
+   "Örümcek Ömer önlük ördü,",
+   "Önlüğü önce öküz gördü.",
+   "Öküz önlüğü önüne taktı,",
+   "Örümcek ona övgüyle baktı."
+  ],
+  "resim": "g3-o2.jpg"
+ },
+ {
+  "harf": "y",
+  "ad": "Yeşil Yengeç",
+  "renk": "m",
+  "satir": [
+   "Yengeç yumağa dayandı,",
+   "Yumak yoldan yuvarlandı.",
+   "Yengeç yan yan yürüdü,",
+   "Yün yumak yolda büyüdü."
+  ],
+  "resim": "g3-y.jpg"
+ },
+ {
+  "harf": "d",
+  "ad": "Dört Dut",
+  "renk": "g",
+  "satir": [
+   "Dalda dört dut durur,",
+   "Duru dört dutu bulur.",
+   "Dört dutu da yiyince",
+   "Dili de mosmor olur."
+  ],
+  "resim": "g3-d.jpg"
+ },
+ {
+  "harf": "z",
+  "ad": "Zıpır Zebra",
+  "renk": "p",
+  "satir": [
+   "Zıp zıp zebra zıpladı,",
+   "Zile bastı, zil zırladı.",
+   "Zürafa zor uyandı,",
+   "Zili çalar saat sandı."
+  ],
+  "resim": "g3-z.jpg"
  }
 ]

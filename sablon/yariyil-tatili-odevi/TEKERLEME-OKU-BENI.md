@@ -46,3 +46,11 @@ s Sarı Sincap: Sarı sincap simit sattı, / Susamını suya attı. / Sazan suda
 ö Örümcek Ömer: Örümcek Ömer önlük ördü, / Önlüğü önce öküz gördü. / Öküz önlüğü önüne taktı, / Örümcek ona övgüyle baktı.
 y Yeşil Yengeç: Yeşil yengeç yumağa dayandı, / Yumak yoldan yuvarlandı. / Yengeç yan yan yürüdü, / Yün yumak yolda büyüdü.
 z Zıpır Zebra: Zıp zıp zebra zıpladı, / Zile bastı, zil zırladı. / Zürafa zor uyandı, / Zili çalar saat sandı.
+3. grup resimlendi, 2-7. sayfalar (18 harf) hazır.
+Son resim: harf-tekerlemelerim/tekerleme-4-grup-resim.txt; panel sırası ç g v ğ j + bitirme belgesi (Elif ile Onat madalyalı).
+Kalan sayfa sırası: 8 ç b g · 9 c ş p · 10 h v ğ · 11 f j + "Sen de yaz" kutusu · 12 bitirme belgesi. b c ş p h f resimleri ../harf-tekerlemeleri klasöründe, metinleri harf.py içinde.
+ç Çilli Çita: Çilli çita çorba içti, / Çorba sıcak, ağzı pişti. / Çatal attı, kaşık kaçtı, / Çilli çita çeşme açtı.
+g Geveze Güvercin: Geveze güvercin güldü, / Gözlüğü göle gömüldü. / Geyik gözlüğü taktı, / Göle bakıp göz kırptı.
+v Veli ile Vapur: Veli vapurda vişne yedi, / Vişne suyu yeleğe değdi. / Vapur öttü, vuuu dedi, / Veli vapura vişne verdi.
+ğ Oğlak ile Yağmur: Yağmur yağdı dağa, bağa, / Oğlak sığındı ağaca. / Eğri büğrü dala değdi, / Dal oğlağa boyun eğdi.
+j Jimnastikçi Jale: Jale jimnastik yapar, / Pijamayla takla atar. / Jaguar jöleye basar, / Japon balığı ona bakar.
