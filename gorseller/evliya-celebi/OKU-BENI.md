@@ -16,7 +16,6 @@ Hepsi yazısız.
 - pano-kartpostallar.jpg
 - pano-yol-haritasi.jpg
 
-## Eksik kalanlar (promptları gorseller/dz-promptlar/ içinde)
-- nisan-14-yurdumuzdan-yerler
+- yurdumuzdan-yerler-sayfasi.jpg (takım tamam)
 
 Not: kapak-3-sinif-harita-kaydirak.jpg içindeki pusulada N, E, S, W harfleri var; kapakta kullanmadan önce K, D, G, B yapılacak ya da silinecek.
