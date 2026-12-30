@@ -93,3 +93,5 @@ Siteye 10 Ocak 2027 paylaşımından önce, ön izleme ve "yükle" onayıyla yü
 DÜZELTME (30 Aralık 2026, 22.5x): Hasan baklavaların hafta sonlarında kalmasını istedi. Geçerli sıra: 1 kapak, 2-21 ilk hafta, 22 baklava (1. hafta), 23-42 ikinci hafta, 43 baklava (2. hafta), 44 belge. Bir üstteki "baklavalar sonda" notu geçersiz.
 
 BAŞLIK (30 Aralık 22.5x): Hasan "Hasan Öğretmen'den Harf Tekerlemeleri" dedi, sarı kırmızı istemedi, balon yazı (Fredoka, balon.py) istedi. Renk seçimi bekleniyor. Seçilince: kitapçık kapağı değişecek, 2. sayfanın başlığı "Sevgili Çocuklar" olacak.
+
+KİTAPÇIK KAPAĞI SEÇİLDİ (30 Aralık 23.0x): Hasan seçimi Claude'a bıraktı. Ad: "Hasan Öğretmen'den Harf Tekerlemeleri". Yazı Titan One, kavisli, sarı-beyaz üstüne mor gölge (kapak_son.py). Geçerli dosya: Hasan-Ogretmenden-Harf-Tekerlemeleri.pdf (13 sayfa); eski Harf-Tekerlemelerim.pdf ve balonlu kapaklar kullanılmaz. 2. sayfa başlığı "Merhaba Çocuklar". Siteye 6 Ocak'ta bu yüklenecek.
