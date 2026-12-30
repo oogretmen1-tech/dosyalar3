@@ -2,7 +2,7 @@
 Hasan'ın kararı: tekerlemeler günlere dağılmaz, TEK sayfada 6 tekerleme ve nasıl okunacağı olur. Resimli 10 sayfa "okuma ve dikte" sayfasıdır.
 - Geçerli: gun.py + okuma-dikte.pdf (10 gün), veli.py (dikte cümleleri, 2 sayfa), kapak-ayi (29 harfli ödev kapağı).
 - Eski, kullanılmaz: tekerleme-dikte.pdf, onizleme/tekerleme-dikte-*.png, eski tekerleme listesi.
-- 7 Ocak seti TAMAM (14 sayfa, son onay ve siteye yükleme bekliyor): kapak-gecit.png, okuma-dikte (10), harf-tekerlemeleri (1), dikte cümleleri (2). Setin adı: Yarıyıl Tatili Diktelerim.
+- YENİ KARAR (30 Aralık 22.07, Hasan): dikte sayfaları ayrı set olarak paylaşılmaz, 10 Ocak tatil ödevinin içinde kalır. Onun yerine 29 harflik ayrı tekerleme kitapçığı yapılacak (kapak: kapak-harf-tekerlemelerim.png). Kitapçığın 7 Ocakta çıkması Claude önerisi, onay bekliyor.
 - 10 Ocak ödevi: matematik 10 gün hazır (mat.py, matematik.pdf; ön izleme gösterildi). Bekleyen: yarım sayfalar (5), bitirme belgesi, sayfa numaralarının birleştirmede düzeltilmesi. Siteye yüklenmedi, Hasan "yükle" demedi.
 Tekerleme sayfası metinleri (30 Aralık: Hasan kendi tekerlememizi yazma fikrini onayladı; dört kısa satır, uyaklı, aynı ses tekrarlı):
 1 Şaşkın Şakir: Şaşkın Şakir şaştı, / şapkası başını aştı. / Şemsiyeyi şapka sandı, / şıp şıp yağmurda ıslandı.
@@ -21,3 +21,13 @@ c Cici Civciv: Cici civciv cıvıl cıvıl, / camın önü ışıl ışıl. / Ce
 p Pofuduk Pamuk: Pofuduk kedi Pamuk, / patisi yumuk yumuk. / Pat pat perdeye tırmandı, / perdeyi peynir sandı.
 h Haylaz Horoz: Haylaz horoz hopladı, / hemen havuç topladı. / Havucun hepsi bitti, / hop, hamağa gitti.
 f Fındık Faresi Fikri: Fındık faresi Fikri, / fıstık yemekmiş fikri. / Fırına girdi fır fır, / fıstık çıktı çıtır çıtır.
+
+## Harf Tekerlemelerim kitapçığı (29 harf)
+Öneri: ses grubu sırasıyla, sayfada 3 tekerleme, büyük resim. Hazır olanlar: b c ş p h f (resimli), t d m ü (metin). ğ ve j kelime içinde çalıştırılır.
+1. grup (görsel promptu tekerleme-1-grup-resim.txt; sıra a n e t i l):
+a Aç Ayı: Aç ayı armut aradı, / aradı, ağaca dayandı. / Ağaç bir anda sallandı, / armut alnında paralandı.
+n Nar ile Nane: Nar nar üstünde, / nane nar altında. / Nuri narı ninesine, / Nalan naneyi annesine.
+e Eşeğin Eleği: Eşek elekle un eler, / eledikçe eğlenir, güler. / Eler eler, un biter, / eşek evine geri gider.
+t Tonton Tırtıl (yukarıda)
+i İki İnek: İki inek ip atladı, / ip ineğe takıldı. / İncecik ipi çekince / iki inek yere yığıldı.
+l Lale ile Leylek: Lüle lüle laleler, / leylek Leyla'yı bekler. / Leyla lokum getirince / leylek lak lak eder, güler.
