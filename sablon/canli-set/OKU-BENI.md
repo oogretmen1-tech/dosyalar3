@@ -33,6 +33,7 @@ Klasörü kopyala, içinde çalıştır (python3, playwright, pillow, fonttools,
   - El işi (`afis_kitap_isi2.py`, `elisi`): maske ortada büyük, çevresinde kalıplar; başlık düz iki renk.
   - Üç afişin zemini birbirinden farklı renkte olur (Ç'de yeşil, ahşap, mor). Profilde sarı çok birikti; sarı zemin kullanma, önce son paylaşımların rengine bak.
 - Fasikülde iki matematik karesi "Matematik de içinde" şeridiyle.
+- KARE SEÇİMİ (Hasan, 30 Aralık 2026): kaydırılan karelere en çarpıcı sayfalar konur, sırada da öne alınır. Metin sayfaları (resimli okuma, okuduğunu anlama) ve dikte sayfaları (görsel dikte, her güne dikte) mutlaka olur; harf yazma satırları gibi her fasikülde bulunan sıradan sayfalar onların yerini almaz. Her karede bir sayfa; ikişerli yapılırsa küçük kalıyor.
 - Müzik konmaz; Hasan paylaşımdan sonra Instagram'da kendisi ekler.
 - Örnek kareler: `gonderi/cc-sesi-fasikul` (canli-yelpaze-yesil-01, canli-02…10), `gonderi/okuma-kitapcigi-16`, `gonderi/cc-harfi-el-isi`; bu ikisinin ilk karesi `yeni-afis-01`, sonrası canli-02…10.
 
