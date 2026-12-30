@@ -9,7 +9,7 @@ u='data:image/jpeg;base64,'+base64.b64encode(open('kapak2.jpg','rb').read()).dec
 def yz(t,y,b,f):
     o=f'x="105" y="{y}" text-anchor="middle" font-size="{b}" font-weight="800" stroke-linejoin="round" letter-spacing="1"'
     return [f'<text {o} fill="#fff" stroke="#fff" stroke-width="6">{t}</text>',f'<text {o} fill="#12305c" stroke="#12305c" stroke-width="3.4">{t}</text>',f'<text {o} fill="{f}" stroke="{f}" stroke-width=".5">{t}</text>']
-A=yz('Harf',32,25,'#ffd21f');B=yz('Tekerlemelerim',62,22,'#ff4b2e')
+A=yz('Harf',34,27,'#ffd21f');B=yz('Tekerlemelerim',61,18.8,'#ff4b2e')
 et=[('1. Sınıf','#6a35b0'),('29 Harf','#d9381e'),('29 Tekerleme','#1c7a3c'),('Yarıyıl Tatili','#b85400')]
 h=f'''<!DOCTYPE html><html lang="tr"><meta charset="utf-8"><style>{css}</style><style>*{{box-sizing:border-box;margin:0;padding:0}}@page{{size:A4;margin:0}}
 .a4{{width:210mm;height:297mm;position:relative;overflow:hidden}}.a4>img,.a4>svg{{position:absolute;left:0;top:0;width:210mm;height:297mm}}
