@@ -77,3 +77,8 @@ Bekleyen: Hasan'ın onayı. Sonra Word, HTML (Sayfa Seç), kart, arama, sitemap,
 Hasan yarım yarım sayfaları istemedi (veliler ve çocuk karıştırır). Artık her günün 3 tam sayfası var: dikte, matematik, üçüncü sayfa. Üçüncü sayfa tek günlerde METİN YAZMA (4 cümle, önce alt alta, sonra düz yazı), çift günlerde HAYAT BİLGİSİ (doğru-boya, yaz, çiz).
 Dikte cümleleri artık aynı sayfanın altında, "Veliye not" şeridinde (kesik çizgiden katlanır); arkadaki veli sayfaları kalktı. Harf Tekerlemeleri sayfası ödevden çıktı (ayrı kitapçık var).
 Toplam 32 sayfa: 1 kapak, 2-31 günler, 32 belge. Kod: gun.py, mat.py, ucuncu.py, birlestir.py. Metinler ucuncu.py içindeki M listesinde.
+
+## GEÇERLİ DÜZEN: 42 SAYFA, GÜNDE 4 SAYFA (30 Aralık 2026, 22.5x)
+Hasan: Türkçe dolu dolu olsun, uzun düz yazı okuma metni ve anlama soruları her gün olsun, matematik her gün, Hayat Bilgisi 5 gün yeter.
+Her gün: 1) okuma metni (75-83 kelime) + 4 soru, 2) dikte, 3) matematik, 4) tek gün metin yazma, çift gün Hayat Bilgisi. 1 kapak, 2-41 günler, 42 belge. Kod: ucuncu2.py (ucuncu.py yerine), metinler.py (10 okuma metni ve sorular).
+Bekleyen 4 resim: tatil-odevi-resim-3-okuma.txt, 2x2 panel, sıra Karda Bir Serçe (4. gün), Kurabiye Kokusu (6), Kayıp Eldiven (8), Tren Yolculuğu (10); y-b1..b4.jpg adıyla /root/t'ye konur, sayfalar kendiliğinden doldurur.
