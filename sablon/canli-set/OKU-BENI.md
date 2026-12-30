@@ -27,10 +27,14 @@ Klasörü kopyala, içinde çalıştır (python3, playwright, pillow, fonttools,
 ## Paylaşım (hepsi KAYDIRMALI GÖNDERİ, Reels yok)
 - 4:5 (1080x1350), en çok 10 kare: Metricool otomatik paylaşımda 10'dan fazlasını almaz.
 - 1. kare afiş, 2-9 birer tam sayfa, 10. kare bütün sayfalar + "Kaydet, zümrene gönder".
-- Fasikül afişi kumaş ve dikiş, kitapçık ahşap kitaplık ve harf küpleri, el işi kesme kâğıdı. Üçü birbirine benzemez. Renkler her seste değişir.
+- AFİŞLER (Hasan, 30 Aralık 2026 akşamı onayladı; önceki kumaş, harf küpü ve kesme kâğıdı afişlerinin yerine):
+  - Fasikül (`afis_yelpaze.py`): fasikülün kapağı önde ve büyük, arkasından iki yana ikişer sayfa eğik çıkar; harflerin içi sesin fikrine uygun desenli (Ç'de çiçek). Kumaş, dikişli harf, sayfa üstünde renkli bant YOK. Kapak resminin önü kapatılmaz.
+  - Okuma kitapçığı (`afis_kitap_isi2.py`, `kitapcik`): ahşap zemin, kitapçık önde büyük, sayfalar arkasında dik sıralı. Başlık tek renk, büyük, okunaklı; her harfi ayrı renkte yazılmaz.
+  - El işi (`afis_kitap_isi2.py`, `elisi`): maske ortada büyük, çevresinde kalıplar; başlık düz iki renk.
+  - Üç afişin zemini birbirinden farklı renkte olur (Ç'de yeşil, ahşap, mor). Profilde sarı çok birikti; sarı zemin kullanma, önce son paylaşımların rengine bak.
 - Fasikülde iki matematik karesi "Matematik de içinde" şeridiyle.
 - Müzik konmaz; Hasan paylaşımdan sonra Instagram'da kendisi ekler.
-- Örnek kareler: `gonderi/cc-sesi-fasikul` (canli-kumas-01, canli-02…10), `gonderi/okuma-kitapcigi-16`, `gonderi/cc-harfi-el-isi` (canli-01…10).
+- Örnek kareler: `gonderi/cc-sesi-fasikul` (canli-yelpaze-yesil-01, canli-02…10), `gonderi/okuma-kitapcigi-16`, `gonderi/cc-harfi-el-isi`; bu ikisinin ilk karesi `yeni-afis-01`, sonrası canli-02…10.
 
 ## Resimler
 Resim gerekiyorsa işe başlar başlamaz promptları Hasan'a gönder: kapak, iki metin sahnesi, altı nesnelik siyah beyaz boyama tablosu, el işi maskesi. İngilizce, tek parça, canlı doygun renk. Ç'nin promptları örnek: `prompt/`.
