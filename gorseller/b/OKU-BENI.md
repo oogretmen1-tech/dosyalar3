@@ -15,5 +15,5 @@ P harfi henüz verilmedi: "top" ve "pota" yazılmaz.
 El işi önerisi: hece yazılı toplar kesik potadan geçer, altta kelime olur.
 
 ## B el işi setine eklenecek (Hasan 30 Aralık 2026'da "tamam" dedi)
-"Benim formam": arkadan görünen büyük, boş basketbol forması. Çocuk sırtına adını ve sevdiği numarayı yazar, boyar, keser; formalar panoya asılır. Fasiküle değil EL İŞİ SETİNE konur (fasikül 25 sayfayı geçmesin). Resmi Hasan üretecek (benim-formam.jpg); gelmediyse iste.
+"Benim formam": arkadan görünen büyük, boş basketbol forması. Çocuk sırtına adını ve sevdiği numarayı yazar, boyar, keser; formalar panoya asılır. Fasiküle değil EL İŞİ SETİNE konur (fasikül 25 sayfayı geçmesin). Resim: benim-formam.jpg (Hasan üretti).
 Diğer sesler: gorseller/harflerle-spor/OKU-BENI.md
