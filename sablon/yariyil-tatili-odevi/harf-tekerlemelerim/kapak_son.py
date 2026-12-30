@@ -14,7 +14,7 @@ for(let k=8;k>0;k--)ciz(all,'#3d1590',4.4,'#3d1590',k*.42);
 ciz(all,'#6a2bd9',4.4,'#6a2bd9',0);
 ciz(H,'','','url(#p)',0);ciz(T,'','','#fff',0);
 const arc=(y0,y1,x)=>{const yy=(X,y)=>y+R*(1-Math.cos(Math.asin((X-105)/R)));let u=[],d=[];for(let X=105-x;X<=105+x+.1;X+=2){u.push(`${X},${yy(X,y0)}`);d.unshift(`${X},${yy(X,y1)}`)}const l=105-x,r=105+x,m=(y0+y1)/2;return `M${u.join(' L')} L${r-5},${yy(r,m)} L${d.join(' L')} L${l+5},${yy(l,m)} Z`};
-const p=document.createElementNS(NS,'path');p.setAttribute('d',arc(11.2,24.2,59));p.setAttribute('fill','#ff3d9a');p.setAttribute('stroke','#fff');p.setAttribute('stroke-width',1.3);p.setAttribute('stroke-linejoin','round');s.append(p);
+const p=document.createElementNS(NS,'path');p.setAttribute('d',arc(11.2,24.2,59));p.setAttribute('fill','#ff7a00');p.setAttribute('stroke','#fff');p.setAttribute('stroke-width',1.3);p.setAttribute('stroke-linejoin','round');s.append(p);
 ciz(S,'','','#fff',0);const r=s.getBBox();return [r.x,210-r.x-r.width,r.y,r.y+r.height]}'''
 t=h[:a]+'<svg id="s" viewBox="0 0 210 297"><defs><linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset=".1" stop-color="#ffe95c"/><stop offset=".9" stop-color="#ffc400"/></linearGradient></defs></svg>'+h[b:]
 t=t.replace('<style>*','<style>'+ff(D)+'*',1).replace('top:75mm','top:88mm').replace('font-size:22px;font-weight:700','font-size:20px;font-weight:700')

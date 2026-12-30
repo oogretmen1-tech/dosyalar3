@@ -95,3 +95,5 @@ DÜZELTME (30 Aralık 2026, 22.5x): Hasan baklavaların hafta sonlarında kalmas
 BAŞLIK (30 Aralık 22.5x): Hasan "Hasan Öğretmen'den Harf Tekerlemeleri" dedi, sarı kırmızı istemedi, balon yazı (Fredoka, balon.py) istedi. Renk seçimi bekleniyor. Seçilince: kitapçık kapağı değişecek, 2. sayfanın başlığı "Sevgili Çocuklar" olacak.
 
 KİTAPÇIK KAPAĞI SEÇİLDİ (30 Aralık 23.0x): Hasan seçimi Claude'a bıraktı. Ad: "Hasan Öğretmen'den Harf Tekerlemeleri". Yazı Titan One, kavisli, sarı-beyaz üstüne mor gölge (kapak_son.py). Geçerli dosya: Hasan-Ogretmenden-Harf-Tekerlemeleri.pdf (13 sayfa); eski Harf-Tekerlemelerim.pdf ve balonlu kapaklar kullanılmaz. 2. sayfa başlığı "Merhaba Çocuklar". Siteye 6 Ocak'ta bu yüklenecek.
+
+Kapak şeridi pembe değil TURUNCU (Hasan pembeyi beğenmedi, 30 Aralık 23.03). Başka yapay zekâda üretilen kapak denendi, Hasan bizimkini seçti.
