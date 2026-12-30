@@ -126,7 +126,7 @@ st+="""
 .uc{display:grid;grid-template-columns:repeat(3,1fr);border-radius:5mm;padding:1.5mm 3mm}.uc div{display:flex;align-items:center;justify-content:center;gap:3mm}.uc img{width:27mm;height:25mm;object-fit:contain}.uc .kt{width:17mm;height:17mm}
 """
 BL=[('Say, Yaz','25 Ocak Pazartesi','#d9381e','#ffe9a8',a),("20'den Geriye",'26 Ocak Salı','#1c7a3c','#dff5c4',b),("100'e Kadar",'27 Ocak Çarşamba','#1f5fb0','#cfe8ff',g3),('Onar Onar','28 Ocak Perşembe','#6a35b0','#ffe3b0',g4),('Beşer Beşer','29 Ocak Cuma','#c2185b','#ffe08a',g5),('Şekil Örüntüsü','1 Şubat Pazartesi','#0b7a83','#ffe9a8',g6),('Sayı Örüntüsü','2 Şubat Salı','#b85400','#ffe3b0',g7),('Tahmin Et, Say','3 Şubat Çarşamba','#5b7a00','#ffe9a8',g8),('Kaç Tane Uzunlukta'.replace('Kaç Tane Uzunlukta','Uzunluk Ölçme'),'4 Şubat Perşembe','#3a47b0','#ffe3b0',g9),('Ağır mı, Hafif mi','5 Şubat Cuma','#0f7299','#ffe9a8',g10)]
-h=''.join(sayfa(n,t,d_,c_,k_,ic,4*n+(n>5)) for n,(t,d_,c_,k_,ic) in enumerate(BL,1))
+h=''.join(sayfa(n,t,d_,c_,k_,ic,4*n) for n,(t,d_,c_,k_,ic) in enumerate(BL,1))
 open('mat.html','w').write(f'<!DOCTYPE html><html lang="tr"><meta charset="utf-8"><style>{css}</style><style>{st}</style><body>{h}</body></html>')
 with sync_playwright() as p:
     br=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);g=br.new_page(viewport={'width':794,'height':1123},device_scale_factor=2)

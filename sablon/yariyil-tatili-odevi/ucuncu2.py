@@ -8,7 +8,7 @@ M=[('Kardan Kale',['Bahçeye çok kar yağdı.','Elif ile Onat koştu.','Kocaman
 ('Kütüphane Günü',['Onat kütüphaneye gitti.','Raflar kitap doluydu.','Onat uzay kitabını seçti.','Dedesiyle birlikte okudu.']),
 ('Çantam Hazır',['Tatil bitti, okul yaklaştı.','Elif çantasını topladı.','Kedi çantanın içine girdi.','Elif ona çok güldü.'])]
 R=['Acil durumda yardıma gelen bir aracı çiz, boya.','Aileni çiz, boya.','Ailenle yaptığın kahvaltıyı çiz, boya.','Evde yaptığın bir işi çiz, boya.','Yaşadığın yerde en sevdiğin yeri çiz, boya.']
-ft=lambda n:f'<footer><span>Dijital Öğretmen · Hasan Tutuş · dijitalogretmen.org</span><b>{4*n+1+(n>5)}</b></footer>'
+ft=lambda n:f'<footer><span>Dijital Öğretmen · Hasan Tutuş · dijitalogretmen.org</span><b>{4*n+1}</b></footer>'
 def kap(g,ic): return f'<section class="a4" style="--c:{g[4]};--k:{K[g[4]]}"><div class="p">{ic}{ft(g[0])}</div></section>'
 from metinler import T
 def okuma(n):
@@ -16,7 +16,7 @@ def okuma(n):
     r=f'<img src="{u(f)}">' if os.path.exists(f) else '<span class="bek">Resim gelecek</span>'
     return f'''<section class="a4 oku" style="--c:{g[4]};--k:{K[g[4]]}"><div class="p">{ust(g,bas)}<div class="mt">{r}<p>{mt}</p></div>
 <div class="ok"><b>Oku, boya.</b>{''.join(f'<span><i></i>{x}</span>' for x in('1. okuma','2. okuma','3. okuma'))}</div><p class="y">Soruları cevapla.</p>
-{''.join(f'<div class="so"><p><b>{i}</b>{x}</p>{sat()}</div>' for i,x in enumerate(so,1))}{ft2(4*n+2+(n>4))}</div></section>'''
+{''.join(f'<div class="so"><p><b>{i}</b>{x}</p>{sat()}</div>' for i,x in enumerate(so,1))}{ft2(4*n+2)}</div></section>'''
 ft2=lambda n:f'<footer><span>Dijital Öğretmen · Hasan Tutuş · dijitalogretmen.org</span><b>{n}</b></footer>'
 B=[[('o1','Onat kırmızı atkıyı kuleye bağladı.'),('o2','Elif boş kutuları odaya topladı.'),('b1','Küçük serçe yem evine kondu.')],[('b2','Nine fırında sıcak kurabiye pişirdi.'),('b3','Yavru köpek sarı eldivene sarıldı.'),('b4','Onat buğulu cama gemi çizdi.')]]
 def baklava(h):
@@ -25,7 +25,7 @@ def baklava(h):
         w=c.split(); L=[' '.join(w[:k]) for k in (1,2,3,4,5,4,3,2,1)]
         r+=f'<div class="bk" style="--c:{a};--k:{z}"><img src="{u(f"y-{im}.jpg")}"><div class="bl9">'+''.join(f'<p class="{"tam" if j==4 else ""}">{x}</p>' for j,x in enumerate(L))+'</div><div class="uc">'+''.join(f'<i>{q}</i>' for q in (1,2,3))+'</div></div>'
     c=['#6a35b0','#c2185b'][h]
-    return f'<section class="a4" style="--c:{c};--k:#fff"><div class="p"><div class="ust"><b class="g">{h+1}. hafta</b><h1>Okuma Baklavası</h1><span class="t">Türkçe</span></div><p class="y">Yukarıdan aşağıya üç kez oku, okudukça daireyi boya.</p>{r}{ft2(22 if h==0 else 43)}</div></section>'
+    return f'<section class="a4" style="--c:{c};--k:#fff"><div class="p"><div class="ust"><b class="g">{h+1}. hafta</b><h1>Okuma Baklavası</h1><span class="t">Türkçe</span></div><p class="y">Yukarıdan aşağıya üç kez oku, okudukça daireyi boya.</p>{r}{ft2(42+h)}</div></section>'
 def metin(i):
     g=G[2*i]; b,c=M[i]
     return kap(g,f'''{ust(g,'Metin Yazma')}<p class="y">Okuduğun metnin kısa hâli. Cümleyi oku, altına yaz.</p><div class="al4">{''.join(f'<div class="so"><p><b>{n}</b>{x}</p>{sat()}</div>' for n,x in enumerate(c,1))}</div>

@@ -85,3 +85,7 @@ Bekleyen 4 resim: tatil-odevi-resim-3-okuma.txt, 2x2 panel, sıra Karda Bir Ser�
 
 ## 44 SAYFA, RESİMLER TAMAM (30 Aralık 2026, 22.5x)
 4 okuma resmi geldi, eksik resim yok. Dikte cümleleri sayfa altında alt alta, renkli "Veliye not" kutusuyla. Hafta sonlarına Okuma Baklavası eklendi (sayfa 22 ve 43; fikir Hasan'dan). 1 kapak, 2-21 ilk hafta, 22 baklava, 23-42 ikinci hafta, 43 baklava, 44 belge. Son onay bekleniyor.
+
+## SON HÂL, HASAN "TAMAM" DEDİ (30 Aralık 2026, 22.52)
+44 sayfa: 1 kapak, 2-41 günler (günde 4 sayfa = arkalı önlü 2 kâğıt), 42-43 okuma baklavası, 44 belge. Baklavalar sona alındı ki kapaksız basınca her gün kendi 2 kâğıdında kalsın (42 sayfa, 21 kâğıt). Sayfa Seç'te kapak ve belge seçimden çıkarılabilsin.
+Siteye 10 Ocak 2027 paylaşımından önce, ön izleme ve "yükle" onayıyla yüklenir.
