@@ -72,3 +72,8 @@ HB: 2 acil durum (112, sakin olmak) · 4 ailem · 6 evde nezaket · 8 evdeki gö
 Yariyil-Tatili-Odevim.pdf, 30 sayfa. Sıra: 1 kapak (ayılı); her iki gün için dikte, matematik, dikte, matematik, yarım sayfa (okuma + H. Bilgisi) = 2-26; 27 Harf Tekerlemeleri; 28-29 dikte cümleleri; 30 bitirme belgesi. Sayfa numaraları uyumlu.
 Kod: yarim.py (yarım sayfalar + belge), birlestir.py (30 sayfa). Hepsi sayfalar/ klasöründe görsel olarak da var.
 Bekleyen: Hasan'ın onayı. Sonra Word, HTML (Sayfa Seç), kart, arama, sitemap, istatistik; paylaşım 10 Ocak 16.00 "paylaş" onayıyla. Kendi sınıfı için ikinci sürüm (uçan kitap kapağı, t d m ü tekerlemeleri) yapılacak.
+
+## YENİ DÜZEN, GEÇERLİ OLAN BU (30 Aralık 2026, 22.4x)
+Hasan yarım yarım sayfaları istemedi (veliler ve çocuk karıştırır). Artık her günün 3 tam sayfası var: dikte, matematik, üçüncü sayfa. Üçüncü sayfa tek günlerde METİN YAZMA (4 cümle, önce alt alta, sonra düz yazı), çift günlerde HAYAT BİLGİSİ (doğru-boya, yaz, çiz).
+Dikte cümleleri artık aynı sayfanın altında, "Veliye not" şeridinde (kesik çizgiden katlanır); arkadaki veli sayfaları kalktı. Harf Tekerlemeleri sayfası ödevden çıktı (ayrı kitapçık var).
+Toplam 32 sayfa: 1 kapak, 2-31 günler, 32 belge. Kod: gun.py, mat.py, ucuncu.py, birlestir.py. Metinler ucuncu.py içindeki M listesinde.
