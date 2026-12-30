@@ -91,3 +91,5 @@ Bekleyen 4 resim: tatil-odevi-resim-3-okuma.txt, 2x2 panel, sıra Karda Bir Ser�
 Siteye 10 Ocak 2027 paylaşımından önce, ön izleme ve "yükle" onayıyla yüklenir.
 
 DÜZELTME (30 Aralık 2026, 22.5x): Hasan baklavaların hafta sonlarında kalmasını istedi. Geçerli sıra: 1 kapak, 2-21 ilk hafta, 22 baklava (1. hafta), 23-42 ikinci hafta, 43 baklava (2. hafta), 44 belge. Bir üstteki "baklavalar sonda" notu geçersiz.
+
+BAŞLIK (30 Aralık 22.5x): Hasan "Hasan Öğretmen'den Harf Tekerlemeleri" dedi, sarı kırmızı istemedi, balon yazı (Fredoka, balon.py) istedi. Renk seçimi bekleniyor. Seçilince: kitapçık kapağı değişecek, 2. sayfanın başlığı "Sevgili Çocuklar" olacak.
