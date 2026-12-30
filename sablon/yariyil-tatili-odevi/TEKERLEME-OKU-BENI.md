@@ -55,3 +55,4 @@ v Veli ile Vapur: Veli vapurda vişne yedi, / Vişne suyu yeleğe değdi. / Vapu
 ğ Oğlak ile Yağmur: Yağmur yağdı dağa, bağa, / Oğlak sığındı ağaca. / Eğri büğrü dala değdi, / Dal oğlağa boyun eğdi.
 j Jimnastikçi Jale: Jale jimnastik yapar, / Pijamayla takla atar. / Jaguar jöleye basar, / Japon balığı ona bakar.
 KİTAPÇIK BİTTİ (30 Aralık, 22.2x): harf-tekerlemelerim/Harf-Tekerlemelerim.pdf, 12 sayfa. Bütün sayfalar Hasan'a gösterildi. "Yükle" onayı bekleniyor. Onaydan sonra: Word, HTML sayfası (Sayfa Seç, Yazdır), ana sayfa kartı, arama dizini, istatistik. Instagram kaydırmalı gönderisi 7 Ocak için ayrıca hazırlanıp gösterilecek.
+GÜNCEL: kitapçık 13 sayfa. 2. sayfaya Hasan Öğretmen'in yazısı ve kendi adının tekerlemesi eklendi (Hasan Hoca harf saçtı, / Harfler hop hop kaçtı. / Her harf bir hece buldu, / Hepsi bir hikâye oldu.). Hasan'ın fotoğrafı KONMAZ (kendisi vazgeçti). "Yükle" onayı bekleniyor.
