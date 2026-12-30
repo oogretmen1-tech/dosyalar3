@@ -82,3 +82,6 @@ Toplam 32 sayfa: 1 kapak, 2-31 günler, 32 belge. Kod: gun.py, mat.py, ucuncu.py
 Hasan: Türkçe dolu dolu olsun, uzun düz yazı okuma metni ve anlama soruları her gün olsun, matematik her gün, Hayat Bilgisi 5 gün yeter.
 Her gün: 1) okuma metni (75-83 kelime) + 4 soru, 2) dikte, 3) matematik, 4) tek gün metin yazma, çift gün Hayat Bilgisi. 1 kapak, 2-41 günler, 42 belge. Kod: ucuncu2.py (ucuncu.py yerine), metinler.py (10 okuma metni ve sorular).
 Bekleyen 4 resim: tatil-odevi-resim-3-okuma.txt, 2x2 panel, sıra Karda Bir Serçe (4. gün), Kurabiye Kokusu (6), Kayıp Eldiven (8), Tren Yolculuğu (10); y-b1..b4.jpg adıyla /root/t'ye konur, sayfalar kendiliğinden doldurur.
+
+## 44 SAYFA, RESİMLER TAMAM (30 Aralık 2026, 22.5x)
+4 okuma resmi geldi, eksik resim yok. Dikte cümleleri sayfa altında alt alta, renkli "Veliye not" kutusuyla. Hafta sonlarına Okuma Baklavası eklendi (sayfa 22 ve 43; fikir Hasan'dan). 1 kapak, 2-21 ilk hafta, 22 baklava, 23-42 ikinci hafta, 43 baklava, 44 belge. Son onay bekleniyor.
