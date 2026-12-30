@@ -16,10 +16,31 @@ st='''*{box-sizing:border-box;margin:0;padding:0}@page{size:A4;margin:0}.a4{widt
 .ok{display:flex;justify-content:space-around;font-size:19px}.ok span{display:flex;align-items:center;gap:2.5mm}.ok i{width:8.5mm;height:8.5mm;border-radius:50%;border:.7mm solid #14284a;background:#fff}
 .di{font-size:19px}.di b{color:var(--c);font-size:23px;margin-right:2mm;font-weight:800}.dk{display:flex;flex-direction:column;gap:3mm}.dk div{display:flex;align-items:center;gap:3mm}.dk b{width:8mm;height:8mm;border-radius:2.5mm;background:var(--c);color:#fff;font-size:19px;display:flex;align-items:center;justify-content:center;flex:none}.sat{flex:1;height:13.4mm;display:block}
 footer{display:flex;justify-content:space-between;font-size:13px}'''
-b=sayfa(1,'25 Ocak Pazartesi','tekerleme-1-kartal.jpg',['Dal sarkar, kartal kalkar.','Kartal kalkar, dal sarkar.'],'#d9381e','#ffe9a8',2)
-open('gun.html','w').write(f'<!DOCTYPE html><html lang="tr"><meta charset="utf-8"><style>{css}</style><style>{st}</style><body>{b}</body></html>')
+
+G=[(1,'25 Ocak Pazartesi','1-kartal',['Dal sarkar, kartal kalkar.','Kartal kalkar, dal sarkar.'],'#d9381e',['Kartal dala kondu.','Dal birden sallandı.','Sincap dala sarıldı.','Civcivler yukarı baktı.','Kartal gökyüzüne uçtu.']),
+(2,'26 Ocak Salı','2-karga',['Karga karga gak dedi,','çık şu dala bak dedi.'],'#1c7a3c',['Karga çimende durdu.','Gagasını kocaman açtı.','Mavi kuş daldan baktı.','Karga ona dalı gösterdi.','Yapraklar havada uçtu.']),
+(3,'27 Ocak Çarşamba','3-leylek',['Leylek leylek lekirdek,','hani bana çekirdek.'],'#1f5fb0',['Leylek yuvasında durdu.','Serçe bir çekirdek buldu.','Leylek çekirdeği istedi.','Serçe onu sıkıca tuttu.','Bahçede ayçiçeği açtı.']),
+(4,'28 Ocak Perşembe','4-portakal',['Portakalı soydum,','baş ucuma koydum.'],'#6a35b0',['Elif sabah uyandı.','Yanında portakal vardı.','Kabuğu havaya fırladı.','Kedi kabuğu tutmak istedi.','Elif çok güldü.']),
+(5,'29 Ocak Cuma','5-kose',['Şu köşe yaz köşesi,','şu köşe kış köşesi,','ortada su şişesi.'],'#c2185b',['Güneş denizi ısıttı.','Elif kumda yürüdü.','Karşı tepeye kar yağdı.','Elif montunu giydi.','Şişesi kumda kaldı.']),
+(6,'1 Şubat Pazartesi','6-kus',['İğne battı, canımı yaktı,','tombul kuş, arabaya koş,',"arabanın tekeri, İstanbul'un şekeri."],'#0b7a83',['Ayı sarı arabaya bindi.','Kuşa el salladı.','Tombul kuş hızla koştu.','Yolda toz kalktı.','Ayı kapıyı açtı.']),
+(7,'2 Şubat Salı','7-kup',['Kırk küp,','kırkının da kulpu kırık küp.'],'#b85400',['Küpler üst üste dizildi.','Kedi en üste çıktı.','Küpler sallandı.','Kedi düşmemeye çalıştı.','Fare küpten onu izledi.']),
+(8,'3 Şubat Çarşamba','8-hosaf',['Üç tunç tas','has kayısı hoşafı.'],'#5b7a00',['Masada üç tas hoşaf vardı.','Eşek hoşafı kokladı.','Bir kayısı havaya zıpladı.','Serçe büyük kaşık getirdi.','Hepsi hoşafı çok sevdi.']),
+(9,'4 Şubat Perşembe','9-yogurt',['Bu yoğurdu','sarımsaklasak da mı saklasak,','sarımsaklamasak da mı saklasak?'],'#3a47b0',['Onat yoğurdu tattı.','Burnu yoğurt oldu.','Elif sarımsağı gösterdi.','Kedi dudağını yaladı.','Sonunda birlikte güldüler.']),
+(10,'5 Şubat Cuma','10-berber',['Bir berber bir berbere,','gel beraber bir berber','dükkânı açalım demiş.'],'#0f7299',['Aslan berbere geldi.','Kırmızı koltuğa oturdu.','Koyun yelesini taradı.','Horoz ona ayna tuttu.','Aslan kendini çok beğendi.'])]
+K={'#d9381e':'#ffe9a8','#1c7a3c':'#dff5c4','#1f5fb0':'#cfe8ff','#6a35b0':'#ffe3b0','#c2185b':'#ffe08a','#0b7a83':'#ffe9a8','#b85400':'#ffe3b0','#5b7a00':'#ffe9a8','#3a47b0':'#ffe3b0','#0f7299':'#ffe9a8'}
+b=''.join(sayfa(n,t,f'tekerleme-{f}.jpg',l,c,K[c],n+1) for n,t,f,l,c,_ in G)
+b=b.replace('<div class="tek"><p>','<div class="tek"><p>')
+st+=""".tek:has(p:nth-child(3)){font-size:29px;line-height:1.26}.tek.w{font-size:33px}
+.v{background:#12305c;--c:#12305c}.v .p{padding:6mm 8mm}.v h1{text-align:center;font-size:32px}.v .not{font-size:16.5px;line-height:1.45;background:#ffe9a8;border-radius:4mm;padding:3mm 5mm}
+.r{display:flex;gap:4mm;align-items:center;border-top:.3mm solid #b9c4d6;padding-top:2.2mm}.r>b{flex:none;width:22mm;text-align:center;color:#fff;border-radius:3mm;font-size:17px;padding:1.4mm 0}.r p{font-size:17.5px;line-height:1.42}"""
+b=b.replace('<div class="tek"><p>Bu yo','<div class="tek w"><p>Bu yo')
+v='<section class="a4 v"><div class="p"><h1>Veli için dikte cümleleri</h1><p class="not">Her gün önce tekerlemeyi birlikte okuyun, sonra o günün beş cümlesini yazdırın. Cümleyi bir kez bütün olarak, bir kez de yavaşça söyleyin. Bitince birlikte okuyun, yanlış yazılan kelimeyi çocuğunuz kendisi düzeltsin.</p>'+''.join(f'<div class="r"><b style="background:{c}">{n}. gün</b><p>{" ".join(d)}</p></div>' for n,_,_,_,c,d in G)+'<footer><span>Dijital Öğretmen · Hasan Tutuş · dijitalogretmen.org</span><b>12</b></footer></div></section>'
+open('gun.html','w').write(f'<!DOCTYPE html><html lang="tr"><meta charset="utf-8"><style>{css}</style><style>{st}</style><body>{b+v}</body></html>')
+import os;os.makedirs('son',exist_ok=True)
 with sync_playwright() as p:
     br=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);g=br.new_page(viewport={'width':794,'height':1123},device_scale_factor=2)
-    g.goto('file:///root/t/gun.html');g.wait_for_timeout(1000)
-    print(g.evaluate("(e=>[e.scrollHeight-e.clientHeight,e.scrollWidth-e.clientWidth])(document.querySelector('.p'))"))
-    g.locator('.a4').screenshot(path='ornek-1-gun-tekerleme-dikte.png')
+    g.goto('file:///root/t/gun.html');g.wait_for_timeout(1500)
+    print(g.evaluate("[...document.querySelectorAll('.p')].map(e=>[e.scrollHeight-e.clientHeight,e.scrollWidth-e.clientWidth,Math.max(0,...[...e.querySelectorAll('.tek p')].map(q=>{let r=document.createRange();r.selectNodeContents(q);return Math.round(r.getBoundingClientRect().width)})),e.querySelectorAll('.tek p').length?Math.round(e.querySelector('.tek').clientHeight):0])"))
+    g.pdf(path='tekerleme-dikte.pdf',prefer_css_page_size=True,print_background=True)
+    g.add_style_tag(content='.a4{margin-bottom:20px}')
+    for i,e in enumerate(g.locator('.a4').all()): e.screenshot(path=f'son/tekerleme-dikte-{i+1:02d}.png')
