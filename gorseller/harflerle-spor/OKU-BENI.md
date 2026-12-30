@@ -2,7 +2,7 @@
 
 Hasan'ın seçtiği: B basketbol, V voleybol, F futbol; amaç çocukları spora özendirmek.
 Claude önerisi, kesinleşmedi: seri adı "Harflerle Spor", J judo, "Şimdi sıra sende" hareket köşesi (öğretmene yönelik).
-"Benim formam" sayfası (Hasan: tamam), el işi setinde: B basketbol, V milli takım, F kendi takımının renkleri, J judo kıyafeti (J judo olursa).
+"Benim formam" sayfası yalnızca F sesinde (forma F ile başlar), futbol forması olarak; B, V ve J setlerine konmaz.
 Kızın çizimi aynı, adı her seste değişir: B Buse, V Vildan, F Feyza (öneri).
 
 ## V metinleri (öneri, Hasan'ın istekleriyle yazıldı)

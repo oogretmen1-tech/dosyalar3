@@ -14,6 +14,8 @@ Kızın adı her fasikülde o sesle başlar ya da o sesi içerir; B fasikülünd
 P harfi henüz verilmedi: "top" ve "pota" yazılmaz.
 El işi önerisi: hece yazılı toplar kesik potadan geçer, altta kelime olur.
 
-## B el işi setine eklenecek (Hasan 30 Aralık 2026'da "tamam" dedi)
-"Benim formam": arkadan görünen büyük, boş basketbol forması. Çocuk sırtına adını ve sevdiği numarayı yazar, boyar, keser; formalar panoya asılır. Fasiküle değil EL İŞİ SETİNE konur (fasikül 25 sayfayı geçmesin). Resim: benim-formam.jpg (Hasan üretti).
-Diğer sesler: gorseller/harflerle-spor/OKU-BENI.md
+## B el işi: basketbol topu (Hasan'ın son sözü, 30 Aralık 2026 gece)
+"Benim formam" B'ye KONMAZ: Hasan forma ile B sesinin ilgisi olmadığını söyledi, top istedi. benim-formam.jpg yalnızca arşivde durur.
+Öneri "Basket at, oku": potanın çemberi çizgiden kesilir; hece yazılı toplar (ba be bı bi bo bö bu bü) arkadan yarıktan geçirilir, yanındaki parçayla kelime olur, çocuk okur ve yazar: ba+lık, be+bek, bi+ber, bo+ya, bu+lut, bü+yük, ba+kır, bo+ru. Bir top boş: çocuk kendi hecesini yazar.
+Resimler: basket-potasi.jpg ve basketbol-topu.jpg. Hasan üretecek; arşivde yoksa iste.
+Spor serisi: gorseller/harflerle-spor/OKU-BENI.md
