@@ -4,17 +4,18 @@ css=open('/root/k/dosyalar2/gorseller/meb-harf-tablosu/okul-yazisi.css').read()
 u=lambda f:'data:image/jpeg;base64,'+base64.b64encode(open(f,'rb').read()).decode()
 def sat():
     return '<svg class="sat" viewBox="0 0 170 14.4" preserveAspectRatio="none"><rect x="0" y="7.2" width="170" height="6.9" fill="#d3ebfb"/>'+''.join(f'<line x1="0" x2="170" y1="{y}" y2="{y}" stroke="#2f7fc1" stroke-width=".35"/>' for y in(.3,7.2,14.1))+'</svg>'
+BAS=['','Kartal ile Sincap','Karga ile Mavi Kuş','Leylek ile Serçe',"Elif'in Portakalı",'Yaz ve Kış','Tombul Kuş','Kedi ile Küpler','Kayısı Hoşafı','Yoğurt Kabı','Aslan Berberde']
 def sayfa(no,tarih,img,sat_t,c,k,sf):
-    return f'''<section class="a4" style="--c:{c};--k:{k}"><img class="im" src="{u(img)}"><div class="p"><div class="ust"><b class="g">{no}. gün</b><h1>Tekerlemem</h1><span class="t">{tarih}</span></div>
-<div class="tek">{''.join(f'<p>{x}</p>' for x in sat_t)}</div><div class="ok">{''.join(f'<span><i></i>{x}</span>' for x in('Yavaş okudum','Hızlı okudum','Takılmadan okudum'))}</div>
-<div class="di"><b>Diktem</b> Cümleleri dinle, satırlara yaz.</div><div class="dk">{''.join(f'<div><b>{i}</b>{sat()}</div>' for i in range(1,6))}</div>
+    return f'''<section class="a4" style="--c:{c};--k:{k}"><img class="im" src="{u(img)}"><div class="p"><div class="ust"><b class="g">{no}. gün</b><h1>{BAS[no]}</h1><span class="t">{tarih}</span></div>
+<div class="di">Resme bak. Cümleleri dinle, satırlara yaz.</div><div class="dk">{''.join(f'<div><b>{i}</b>{sat()}</div>' for i in range(1,6))}</div>
+<div class="ok"><b>Yazdıklarını oku, boya.</b>{''.join(f'<span><i></i>{x}</span>' for x in('1. okuma','2. okuma','3. okuma'))}</div>
 <footer><span>Dijital Öğretmen · Hasan Tutuş · dijitalogretmen.org</span><b>{sf}</b></footer></div></section>'''
 st='''*{box-sizing:border-box;margin:0;padding:0}@page{size:A4;margin:0}.a4{width:210mm;height:297mm;background:var(--c);padding:7mm;color:#14284a;display:flex;flex-direction:column;gap:4mm;overflow:hidden}
 .im{width:196mm;height:110.25mm;border-radius:6mm;border:1mm solid #fff;display:block;flex:none}.p{flex:1;min-height:0;background:#fff;border-radius:6mm;padding:4mm 7mm 6mm;display:flex;flex-direction:column;justify-content:space-between}
 .ust{display:grid;grid-template-columns:1fr auto 1fr;align-items:center}.g{justify-self:start;background:var(--c);color:#fff;font-size:22px;border-radius:4mm;padding:1mm 5mm}h1{font-size:33px;font-weight:800;color:var(--c);line-height:1.1}.t{justify-self:end;font-size:16px}
 .tek{background:var(--k);border-radius:5mm;text-align:center;font-size:39px;line-height:1.3;padding:1.5mm 0}
-.ok{display:flex;justify-content:space-around;font-size:19px}.ok span{display:flex;align-items:center;gap:2.5mm}.ok i{width:8.5mm;height:8.5mm;border-radius:50%;border:.7mm solid #14284a;background:#fff}
-.di{font-size:19px}.di b{color:var(--c);font-size:23px;margin-right:2mm;font-weight:800}.dk{display:flex;flex-direction:column;gap:3mm}.dk div{display:flex;align-items:center;gap:3mm}.dk b{width:8mm;height:8mm;border-radius:2.5mm;background:var(--c);color:#fff;font-size:19px;display:flex;align-items:center;justify-content:center;flex:none}.sat{flex:1;height:13.4mm;display:block}
+.ok{display:flex;justify-content:space-between;align-items:center;font-size:19px}.ok b{color:var(--c)}.ok span{display:flex;align-items:center;gap:2.5mm}.ok i{width:8.5mm;height:8.5mm;border-radius:50%;border:.7mm solid #14284a;background:#fff}
+.di{font-size:22px;text-align:center;background:var(--k);border-radius:4mm;padding:1mm 0}.di b{color:var(--c);font-size:23px;margin-right:2mm;font-weight:800}.dk{display:flex;flex-direction:column;gap:4.4mm}.dk div{display:flex;align-items:center;gap:3mm}.dk b{width:8mm;height:8mm;border-radius:2.5mm;background:var(--c);color:#fff;font-size:19px;display:flex;align-items:center;justify-content:center;flex:none}.sat{flex:1;height:16.6mm;display:block}
 footer{display:flex;justify-content:space-between;font-size:13px}'''
 
 G=[(1,'25 Ocak Pazartesi','1-kartal',['Dal sarkar, kartal kalkar.','Kartal kalkar, dal sarkar.'],'#d9381e',['Kartal dala kondu.','Dal birden sallandı.','Sincap dala sarıldı.','Civcivler yukarı baktı.','Kartal gökyüzüne uçtu.']),
@@ -34,13 +35,13 @@ st+=""".tek:has(p:nth-child(3)){font-size:29px;line-height:1.26}.tek.w{font-size
 .v{background:#12305c;--c:#12305c}.v .p{padding:6mm 8mm}.v h1{text-align:center;font-size:32px}.v .not{font-size:16.5px;line-height:1.45;background:#ffe9a8;border-radius:4mm;padding:3mm 5mm}
 .r{display:flex;gap:4mm;align-items:center;border-top:.3mm solid #b9c4d6;padding-top:2.2mm}.r>b{flex:none;width:22mm;text-align:center;color:#fff;border-radius:3mm;font-size:17px;padding:1.4mm 0}.r p{font-size:17.5px;line-height:1.42}"""
 b=b.replace('<div class="tek"><p>Bu yo','<div class="tek w"><p>Bu yo')
-v='<section class="a4 v"><div class="p"><h1>Veli için dikte cümleleri</h1><p class="not">Her gün önce tekerlemeyi birlikte okuyun, sonra o günün beş cümlesini yazdırın. Cümleyi bir kez bütün olarak, bir kez de yavaşça söyleyin. Bitince birlikte okuyun, yanlış yazılan kelimeyi çocuğunuz kendisi düzeltsin.</p>'+''.join(f'<div class="r"><b style="background:{c}">{n}. gün</b><p>{" ".join(d)}</p></div>' for n,_,_,_,c,d in G)+'<footer><span>Dijital Öğretmen · Hasan Tutuş · dijitalogretmen.org</span><b>12</b></footer></div></section>'
+v=''
 open('gun.html','w').write(f'<!DOCTYPE html><html lang="tr"><meta charset="utf-8"><style>{css}</style><style>{st}</style><body>{b+v}</body></html>')
 import os;os.makedirs('son',exist_ok=True)
 with sync_playwright() as p:
     br=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);g=br.new_page(viewport={'width':794,'height':1123},device_scale_factor=2)
     g.goto('file:///root/t/gun.html');g.wait_for_timeout(1500)
-    print(g.evaluate("[...document.querySelectorAll('.p')].map(e=>[e.scrollHeight-e.clientHeight,e.scrollWidth-e.clientWidth,Math.max(0,...[...e.querySelectorAll('.tek p')].map(q=>{let r=document.createRange();r.selectNodeContents(q);return Math.round(r.getBoundingClientRect().width)})),e.querySelectorAll('.tek p').length?Math.round(e.querySelector('.tek').clientHeight):0])"))
-    g.pdf(path='tekerleme-dikte.pdf',prefer_css_page_size=True,print_background=True)
+    print(g.evaluate("[...document.querySelectorAll('.p')].map(e=>[e.scrollHeight-e.clientHeight,e.scrollWidth-e.clientWidth])"))
+    g.pdf(path='okuma-dikte.pdf',prefer_css_page_size=True,print_background=True)
     g.add_style_tag(content='.a4{margin-bottom:20px}')
-    for i,e in enumerate(g.locator('.a4').all()): e.screenshot(path=f'son/tekerleme-dikte-{i+1:02d}.png')
+    for i,e in enumerate(g.locator('.a4').all()): e.screenshot(path=f'son/okuma-dikte-{i+1:02d}.png')
