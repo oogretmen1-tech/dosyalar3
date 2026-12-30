@@ -2,7 +2,8 @@
 Hasan'ın kararı: tekerlemeler günlere dağılmaz, TEK sayfada 6 tekerleme ve nasıl okunacağı olur. Resimli 10 sayfa "okuma ve dikte" sayfasıdır.
 - Geçerli: gun.py + okuma-dikte.pdf (10 gün), veli.py (dikte cümleleri, 2 sayfa), kapak-ayi (29 harfli ödev kapağı).
 - Eski, kullanılmaz: tekerleme-dikte.pdf, onizleme/tekerleme-dikte-*.png, eski tekerleme listesi.
-- Bekleyen: 7 Ocak setinin kapağı (kapak-tekerleme-dikte.txt), matematik 3-10. gün (1-2 örnek olarak gösterildi: mat.py), yarım sayfalar (5), bitirme belgesi. Siteye yüklenmedi.
+- 7 Ocak seti TAMAM (14 sayfa, son onay ve siteye yükleme bekliyor): kapak-gecit.png, okuma-dikte (10), harf-tekerlemeleri (1), dikte cümleleri (2). Setin adı: Yarıyıl Tatili Diktelerim.
+- Bekleyen (10 Ocak ödevi): matematik 3-10. gün (1-2 örnek olarak gösterildi: mat.py), yarım sayfalar (5), bitirme belgesi. Siteye yüklenmedi.
 Tekerleme sayfası metinleri (30 Aralık: Hasan kendi tekerlememizi yazma fikrini onayladı; dört kısa satır, uyaklı, aynı ses tekrarlı):
 1 Şaşkın Şakir: Şaşkın Şakir şaştı, / şapkası başını aştı. / Şemsiyeyi şapka sandı, / şıp şıp yağmurda ıslandı.
 2 Üç Ördek: Üç ördek gölde yüzdü, / üçü üç balık süzdü. / Biri daldı, biri çıktı, / üçüncüsü bize baktı.
