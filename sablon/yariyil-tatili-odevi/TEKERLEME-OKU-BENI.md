@@ -2,7 +2,7 @@
 Hasan'ın kararı: tekerlemeler günlere dağılmaz, TEK sayfada 6 tekerleme ve nasıl okunacağı olur. Resimli 10 sayfa "okuma ve dikte" sayfasıdır.
 - Geçerli: gun.py + okuma-dikte.pdf (10 gün), veli.py (dikte cümleleri, 2 sayfa), kapak-ayi (29 harfli ödev kapağı).
 - Eski, kullanılmaz: tekerleme-dikte.pdf, onizleme/tekerleme-dikte-*.png, eski tekerleme listesi.
-- Bekleyen: tekerleme sayfasının 6'lı görseli (tekerleme-sayfasi-6-resim.txt), matematik ve yarım sayfalar. Siteye yüklenmedi.
+- Bekleyen: 7 Ocak setinin kapağı (kapak-tekerleme-dikte.txt), matematik (10), yarım sayfalar (5), bitirme belgesi. Siteye yüklenmedi.
 Tekerleme sayfası metinleri (30 Aralık: Hasan kendi tekerlememizi yazma fikrini onayladı; dört kısa satır, uyaklı, aynı ses tekrarlı):
 1 Şaşkın Şakir: Şaşkın Şakir şaştı, / şapkası başını aştı. / Şemsiyeyi şapka sandı, / şıp şıp yağmurda ıslandı.
 2 Üç Ördek: Üç ördek gölde yüzdü, / üçü üç balık süzdü. / Biri daldı, biri çıktı, / üçüncüsü bize baktı.
@@ -13,7 +13,7 @@ Tekerleme sayfası metinleri (30 Aralık: Hasan kendi tekerlememizi yazma fikrin
 Günler: mat. 20'ye kadar yazma, 20'den geriye, birer, onar, beşer, şekil örüntüsü, sayı örüntüsü, tahmin, uzunluk, ağır-hafif. Toplama-çıkarma yok (plan: 8 Şubat).
 Yarım sayfa: tek günler okuma (Kardan Kale, Kutudan Kule, Elektrik Kesildi, Kütüphane Günü, Çantam Hazır), çift günler H. Bilgisi (acil durumlar, ailem, evde nezaket, evdeki görevlerim, yaşadığım yer).
 
-## Harf Tekerlemeleri (ÖNERİ, Hasan'ın onayı bekleniyor)
+## Harf Tekerlemeleri (sayfa hazır: harf.py, harf-tekerlemeleri.pdf; Hasan ön izlemeyi gördü, son onayı bekleniyor)
 Başlık fikri Hasan'dan: "Harf Tekerlemeleri". Öneri: 29 harfli ödeve son öğrenilen harfler (b c ş p h f), sınıfın ödevine önceki t d m ü tekerlemeleri. Görsel promptu: harf-tekerlemeleri-6-resim.txt
 b Berber Bekir (yukarıda). ş Şaşkın Şakir (yukarıda).
 c Cici Civciv: Cici civciv cıvıl cıvıl, / camın önü ışıl ışıl. / Cevizi gördü, coştu, / Can'ın cebine koştu.
