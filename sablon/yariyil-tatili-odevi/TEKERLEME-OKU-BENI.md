@@ -56,3 +56,14 @@ v Veli ile Vapur: Veli vapurda vişne yedi, / Vişne suyu yeleğe değdi. / Vapu
 j Jimnastikçi Jale: Jale jimnastik yapar, / Pijamayla takla atar. / Jaguar jöleye basar, / Japon balığı ona bakar.
 KİTAPÇIK BİTTİ (30 Aralık, 22.2x): harf-tekerlemelerim/Harf-Tekerlemelerim.pdf, 12 sayfa. Bütün sayfalar Hasan'a gösterildi. "Yükle" onayı bekleniyor. Onaydan sonra: Word, HTML sayfası (Sayfa Seç, Yazdır), ana sayfa kartı, arama dizini, istatistik. Instagram kaydırmalı gönderisi 7 Ocak için ayrıca hazırlanıp gösterilecek.
 GÜNCEL: kitapçık 13 sayfa. 2. sayfaya Hasan Öğretmen'in yazısı ve kendi adının tekerlemesi eklendi (Hasan Hoca harf saçtı, / Harfler hop hop kaçtı. / Her harf bir hece buldu, / Hepsi bir hikâye oldu.). Hasan'ın fotoğrafı KONMAZ (kendisi vazgeçti). "Yükle" onayı bekleniyor.
+
+## Tatil ödevinin son 6 sayfası
+Takvim (Hasan 30 Aralık): kitapçık siteye 6 Ocak akşamı, paylaşım 7 Ocak 16.00; tatil ödevi paylaşımı 10 Ocak 16.00.
+5 sayfa: üst yarı okuma (tek gün), alt yarı Hayat Bilgisi (çift gün). Düzen: solda kare resim, sağda metin, altta sorular ve yazma satırları; H. Bilgisi'nde resim + "Doğruysa daireyi boya" cümleleri + evde yapılacak bir iş.
+Resimler: tatil-odevi-resim-1-okuma.txt (panel 1-5 okuma sırasıyla, 6 bitirme belgesi), tatil-odevi-resim-2-hayat-bilgisi.txt (panel 1-5 HB sırasıyla, 6 yedek: veli sayfası / hafta sonu köşesi).
+1 Kardan Kale: Tatil sabahı kar yağdı. Elif ile Onat bahçeye koştu. Karları üst üste koydular, kocaman bir kale yaptılar. Onat kalenin tepesine kırmızı atkısını bağladı. Atkı rüzgârda bayrak gibi dalgalandı. / Elif ile Onat ne yaptı? / Onat atkısını nereye bağladı?
+3 Kutudan Kule: Elif boş kutuları topladı. Onat en büyük kutuyu alta koydu. Kule yükseldi, yükseldi, Elif'in boyunu geçti. O sırada kedi bir zıpladı, kutular yere yuvarlandı. İkisi gülerek kuleyi yeniden yaptı. / En alta hangi kutuyu koydular? / Kuleyi kim yıktı?
+5 Elektrik Kesildi: Akşam birden elektrik kesildi. Babası masaya bir fener koydu. Elif ellerini birleştirdi, duvarda bir kuş gölgesi uçtu. Annesi tavşan, dedesi deve yaptı. Işıklar yanınca herkes biraz üzüldü. / Babası masaya ne koydu? / Dedesi hangi hayvanı yaptı?
+7 Kütüphane Günü: Onat dedesiyle kütüphaneye gitti. Raflar tavana kadar kitap doluydu. Onat uzay kitabını seçti. Pencerenin yanına oturdu, sessizce okudu. Kitabı eve de götürebileceğini öğrenince çok sevindi. / Onat kütüphaneye kiminle gitti? / Hangi kitabı seçti?
+9 Çantam Hazır: Tatil bitiyordu. Elif kalemlerini açtı, defterlerini topladı. Tatil ödevini en üste koydu. Kedisi çantanın içine girdi, çıkmak istemedi. Elif onu gülerek kucağına aldı, çantasını kapının yanına bıraktı. / Elif en üste ne koydu? / Çantanın içine kim girdi?
+HB: 2 acil durum (112, sakin olmak) · 4 ailem · 6 evde nezaket · 8 evdeki görevlerim · 10 yaşadığım yer.
