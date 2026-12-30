@@ -67,3 +67,8 @@ Resimler: tatil-odevi-resim-1-okuma.txt (panel 1-5 okuma sırasıyla, 6 bitirme 
 7 Kütüphane Günü: Onat dedesiyle kütüphaneye gitti. Raflar tavana kadar kitap doluydu. Onat uzay kitabını seçti. Pencerenin yanına oturdu, sessizce okudu. Kitabı eve de götürebileceğini öğrenince çok sevindi. / Onat kütüphaneye kiminle gitti? / Hangi kitabı seçti?
 9 Çantam Hazır: Tatil bitiyordu. Elif kalemlerini açtı, defterlerini topladı. Tatil ödevini en üste koydu. Kedisi çantanın içine girdi, çıkmak istemedi. Elif onu gülerek kucağına aldı, çantasını kapının yanına bıraktı. / Elif en üste ne koydu? / Çantanın içine kim girdi?
 HB: 2 acil durum (112, sakin olmak) · 4 ailem · 6 evde nezaket · 8 evdeki görevlerim · 10 yaşadığım yer.
+
+## TATİL ÖDEVİ BİRLEŞTİ (30 Aralık 2026)
+Yariyil-Tatili-Odevim.pdf, 30 sayfa. Sıra: 1 kapak (ayılı); her iki gün için dikte, matematik, dikte, matematik, yarım sayfa (okuma + H. Bilgisi) = 2-26; 27 Harf Tekerlemeleri; 28-29 dikte cümleleri; 30 bitirme belgesi. Sayfa numaraları uyumlu.
+Kod: yarim.py (yarım sayfalar + belge), birlestir.py (30 sayfa). Hepsi sayfalar/ klasöründe görsel olarak da var.
+Bekleyen: Hasan'ın onayı. Sonra Word, HTML (Sayfa Seç), kart, arama, sitemap, istatistik; paylaşım 10 Ocak 16.00 "paylaş" onayıyla. Kendi sınıfı için ikinci sürüm (uçan kitap kapağı, t d m ü tekerlemeleri) yapılacak.

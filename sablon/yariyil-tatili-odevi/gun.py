@@ -29,7 +29,7 @@ G=[(1,'25 Ocak Pazartesi','1-kartal',['Dal sarkar, kartal kalkar.','Kartal kalka
 (9,'4 Şubat Perşembe','9-yogurt',['Bu yoğurdu','sarımsaklasak da mı saklasak,','sarımsaklamasak da mı saklasak?'],'#3a47b0',['Onat yoğurdu tattı.','Burnu yoğurt oldu.','Elif sarımsağı gösterdi.','Kedi dudağını yaladı.','Sonunda birlikte güldüler.']),
 (10,'5 Şubat Cuma','10-berber',['Bir berber bir berbere,','gel beraber bir berber','dükkânı açalım demiş.'],'#0f7299',['Aslan berbere geldi.','Kırmızı koltuğa oturdu.','Koyun yelesini taradı.','Horoz ona ayna tuttu.','Aslan kendini çok beğendi.'])]
 K={'#d9381e':'#ffe9a8','#1c7a3c':'#dff5c4','#1f5fb0':'#cfe8ff','#6a35b0':'#ffe3b0','#c2185b':'#ffe08a','#0b7a83':'#ffe9a8','#b85400':'#ffe3b0','#5b7a00':'#ffe9a8','#3a47b0':'#ffe3b0','#0f7299':'#ffe9a8'}
-b=''.join(sayfa(n,t,f'tekerleme-{f}.jpg',l,c,K[c],n+1) for n,t,f,l,c,_ in G)
+b=''.join(sayfa(n,t,f'tekerleme-{f}.jpg',l,c,K[c],2+5*((n-1)//2)+(0 if n%2 else 2)) for n,t,f,l,c,_ in G)
 b=b.replace('<div class="tek"><p>','<div class="tek"><p>')
 st+=""".tek:has(p:nth-child(3)){font-size:29px;line-height:1.26}.tek.w{font-size:33px}
 .v{background:#12305c;--c:#12305c}.v .p{padding:6mm 8mm}.v h1{text-align:center;font-size:32px}.v .not{font-size:16.5px;line-height:1.45;background:#ffe9a8;border-radius:4mm;padding:3mm 5mm}

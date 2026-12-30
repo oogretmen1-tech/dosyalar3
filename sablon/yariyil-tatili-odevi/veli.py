@@ -9,11 +9,12 @@ header{text-align:center;color:#fff}h1{font-size:34px;font-weight:800;line-heigh
 .sol{position:relative;flex:none;width:63mm}.sol img{display:block;width:63mm;height:35.4mm;border-radius:4mm;border:.8mm solid var(--c)}.gn{align-self:flex-start;flex:none;white-space:nowrap;background:var(--c);color:#fff;font-size:17px;border-radius:3mm;padding:1mm 3mm}
 ol{list-style:none;flex:1;height:100%;display:flex;flex-direction:column;justify-content:space-evenly}li{white-space:nowrap;font-size:21px;line-height:1.15;display:flex;align-items:center;gap:3mm}li i{font-style:normal;font-weight:700;font-size:15px;color:#fff;background:var(--c);width:6.2mm;height:6.2mm;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
 footer{display:flex;justify-content:space-between;color:#fff;font-size:13px}'''
-b=sy(G[:5],'Cümleyi önce bütün olarak, sonra yavaşça söyleyip yazdırın.','Dikte cümleleri, 1. hafta','#12305c',12)+sy(G[5:],'Bitince birlikte okuyun, yanlış yazılan kelimeyi çocuğunuz kendisi düzeltsin.','Dikte cümleleri, 2. hafta','#8c1d54',13)
+b=sy(G[:5],'Cümleyi önce bütün olarak, sonra yavaşça söyleyip yazdırın.','Dikte cümleleri, 1. hafta','#12305c',28)+sy(G[5:],'Bitince birlikte okuyun, yanlış yazılan kelimeyi çocuğunuz kendisi düzeltsin.','Dikte cümleleri, 2. hafta','#8c1d54',29)
 open('veli.html','w').write(f'<!DOCTYPE html><html lang="tr"><meta charset="utf-8"><style>{css}</style><style>{st}</style><body>{b}</body></html>')
 with sync_playwright() as p:
     br=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);g=br.new_page(viewport={'width':794,'height':1123},device_scale_factor=2)
     g.goto('file:///root/t/veli.html');g.wait_for_timeout(1200)
     print(g.evaluate("[...document.querySelectorAll('.k')].map(e=>{let c=e.querySelector('.gn').getBoundingClientRect();return [e.scrollHeight-e.clientHeight,Math.round(Math.min(...[...e.querySelectorAll('li')].map(l=>{let r=document.createRange();r.selectNodeContents(l);return c.left-r.getBoundingClientRect().right})))]})"))
+    g.pdf(path='veli.pdf',prefer_css_page_size=True,print_background=True)
     g.add_style_tag(content='.a4{margin-bottom:20px}')
     for i,e in enumerate(g.locator('.a4').all()): e.screenshot(path=f'son/dikte-cumleleri-{i+1}-hafta.png')
