@@ -15,5 +15,8 @@ Hepsi yazısız.
 
 Not: damlalar ve bulutlar yanlardan birbirine değiyor. Panoda kullanmadan önce tek tek ayrılacak.
 
-## Eksik (promptları gorseller/dz-promptlar içinde)
-subat-11 ile subat-14 arası (4 görsel)
+## Son gelenler (takım tamam)
+- boyama-3-sinif-yorgan.jpg
+- boyama-4-sinif-degirmen.jpg
+- deyim-resimleri-sayfasi.jpg
+- atasozu-resimleri-sayfasi.jpg

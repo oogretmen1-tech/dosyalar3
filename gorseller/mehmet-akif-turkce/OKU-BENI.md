@@ -13,8 +13,8 @@ Hepsi yazısız.
 - kapak-2-sinif-kelime-avi.jpg
 - kapak-3-sinif-kelime-gumrugu.jpg
 
-## Eksik kalanlar (promptları gorseller/dz-promptlar/ içinde)
-- mart-01-pano-degerler-agaci
-- mart-02-pano-yapraklar
-- mart-03-pano-kelime-gumrugu
-- mart-04-pano-bavullar
+## Son gelenler (takım tamam)
+- pano-degerler-agaci.jpg
+- pano-yapraklar.jpg
+- pano-kelime-gumrugu.jpg
+- pano-bavullar.jpg
