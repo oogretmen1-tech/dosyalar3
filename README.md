@@ -1,6 +1,6 @@
 # dosyalar3
 
-Dijital Öğretmen (dijitalogretmen.org) sitesinin PDF, Word ve görsel deposu. 24 Aralık 2026'dan itibaren bütün yeni dosyalar buraya yüklenir; "dosyalar" ve "dosyalar2" depolarına yeni dosya eklenmez.
+Dijital Öğretmen (dijitalogretmen.org) sitesinin PDF, Word ve görsel deposu. 24-31 Aralık 2026 arasındaki dosyalar buradadır. **31 Aralık 2026'dan itibaren yeni dosyalar `dosyalar4` deposuna yüklenir, buraya yeni dosya eklenmez.** Çalışma kalıpları (`sablon/`) burada durur ve buradan okunur.
 
 Yayın adresi: `https://dijitalogretmen.org/dosyalar3/<klasör>/<dosya-adı>`
 
