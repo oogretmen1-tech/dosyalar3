@@ -6,8 +6,14 @@ Hepsi yazısız.
 - pano-damlalar.png
 - pano-soba.png
 - pano-buhar-bulutlari.png
+- kapak-1-sinif-damla.jpg (damlaya damlaya göl olur)
+- kapak-2-sinif-zil.jpg (etekleri zil çalmak)
+- kapak-3-sinif-deve.jpg (pireyi deve yapmak)
+- kapak-4-sinif-un.jpg (ipe un sermek)
+- boyama-1-sinif-eller.jpg
+- boyama-2-sinif-fidan.jpg (ağaç yaşken eğilir)
 
 Not: damlalar ve bulutlar yanlardan birbirine değiyor. Panoda kullanmadan önce tek tek ayrılacak.
 
 ## Eksik (promptları gorseller/dz-promptlar içinde)
-subat-05 ile subat-14 arası (10 görsel)
+subat-11 ile subat-14 arası (4 görsel)
