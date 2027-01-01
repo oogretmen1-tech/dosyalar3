@@ -1,3 +1,5 @@
+> TEKERLEME KİTAPÇIĞI, EN GÜNCEL DURUM (1 Ocak 2027): Geçerli dosya harf-tekerlemelerim/Hasan-Ogretmenden-Harf-Tekerlemeleri.pdf (13 sayfa, sarı "Yepyeni" rozetli kapak). Harf-Tekerlemelerim.pdf eskidir, siteye yüklenmez. Kaydırmalı gönderi KURULDU (Hasan "kur paylaş" dedi): 7 Ocak Instagram 15.53, Facebook ve Threads 16.00; Metricool 497738906 ve 497738919. Yeniden hazırlanmaz ve kurulmaz. Kitapçık o saatten önce sitede olmalı.
+
 # Yarıyıl tatili ödevi: güncel durum (30 Aralık 2026)
 Hasan'ın kararı: tekerlemeler günlere dağılmaz, TEK sayfada 6 tekerleme ve nasıl okunacağı olur. Resimli 10 sayfa "okuma ve dikte" sayfasıdır.
 - Geçerli: gun.py + okuma-dikte.pdf (10 gün), veli.py (dikte cümleleri, 2 sayfa), kapak-ayi (29 harfli ödev kapağı).
