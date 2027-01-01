@@ -101,3 +101,5 @@ Kapak şeridi pembe değil TURUNCU (Hasan pembeyi beğenmedi, 30 Aralık 23.03).
 SON KAPAK (30 Aralık 23.05): Hasan LİLA şeridi seçti, katlı kurdele biçiminde (kapak_lila.py). Adı koyu mor, "Harf" sarı, "Tekerlemeleri" beyaz. Turuncu şerit geçersiz.
 
 SON KAPAK, KESİN (30 Aralık 23.07): Hasan seçimi Claude'a bıraktı: YEŞİL katlı kurdele, adı beyaz ve yumuşak yazı (Baloo 2), kapak_yesil.py. Lila ve turuncu geçersiz.
+
+SON KAPAK (1 Ocak 2027, Hasan seçti): yeşil kurdeleli kapağa canlı SARI rozet eklendi ("Yepyeni / Hiç duyulmamış tekerlemeler"). Kitapçık PDFinin ve kitapcik-01.png dosyasının içinde bu kapak var; 6 Ocakta siteye bu yüklenecek. Kod: rozet.py + rozet_renk.py. 2. kitabın metinleri: harf-tekerlemeleri-2-kitap/TEKERLEMELER-2.md
