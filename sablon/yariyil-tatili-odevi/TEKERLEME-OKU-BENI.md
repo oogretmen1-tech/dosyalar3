@@ -1,3 +1,5 @@
+> TATİL ÖDEVİ, EN GÜNCEL DURUM (1 Ocak 2027): Yariyil-Tatili-Odevim.pdf, 44 sayfa, 10. sayfadaki soru "Kutular nereden çıktı?" oldu (yalnız PDF ve metinler.py düzeltildi; sayfalar/ ve onizleme/ klasöründeki eski görseller kullanılmaz, PDFten üretilir). Hasan onayladı: 9 Ocak akşamı siteye yüklenir. Gönderi KURULDU: 10 Ocak Instagram 15.53, Facebook ve Threads 16.00; Metricool 497748484 ve 497748509.
+
 > TEKERLEME KİTAPÇIĞI, EN GÜNCEL DURUM (1 Ocak 2027): Geçerli dosya harf-tekerlemelerim/Hasan-Ogretmenden-Harf-Tekerlemeleri.pdf (13 sayfa, sarı "Yepyeni" rozetli kapak). Harf-Tekerlemelerim.pdf eskidir, siteye yüklenmez. Kaydırmalı gönderi KURULDU (Hasan "kur paylaş" dedi): 7 Ocak Instagram 15.53, Facebook ve Threads 16.00; Metricool 497738906 ve 497738919. Yeniden hazırlanmaz ve kurulmaz. Kitapçık o saatten önce sitede olmalı.
 
 # Yarıyıl tatili ödevi: güncel durum (30 Aralık 2026)
