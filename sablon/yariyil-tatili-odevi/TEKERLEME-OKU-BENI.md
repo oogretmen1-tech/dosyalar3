@@ -1,3 +1,5 @@
+> METRICOOL NUMARALARI DEĞİŞTİ (2 Ocak 2027): 10 Ocak tatil ödevi gönderisi artık 498469264 (Instagram 15.53) ve 498469286 (Facebook/Threads 16.00). Eski 497748484 ve 497748509 yok; gönderi duruyor, YENİDEN KURULMAZ. 2. ödev gönderisi 17 Ocak: 498469226 ve 498469244.
+
 > KARİKATÜR EKLENDİ (2 Ocak 2027, Hasan istedi): Yariyil-Tatili-Odevim.pdf kapağında imzanın başında, 44. sayfasında mesajıyla Hasan Öğretmen karikatürü var; Hasan-Ogretmenden-Harf-Tekerlemeleri.pdf 2. sayfasında kendi tekerlemesinin yanında var. Siteye BU PDF dosyaları yüklenir, Word de bunlardan üretilir. sayfalar/ ve kitapcik-*.png içindeki eski görsellerden değil, PDFten görsel alınır. Kod: hasan_ekle.py. Ödev gönderisinin 10. karesi yenilendi.
 
 > TATİL ÖDEVİ, EN GÜNCEL DURUM (1 Ocak 2027): Yariyil-Tatili-Odevim.pdf, 44 sayfa, 10. sayfadaki soru "Kutular nereden çıktı?" oldu (yalnız PDF ve metinler.py düzeltildi; sayfalar/ ve onizleme/ klasöründeki eski görseller kullanılmaz, PDFten üretilir). Hasan onayladı: 9 Ocak akşamı siteye yüklenir. Gönderi KURULDU: 10 Ocak Instagram 15.53, Facebook ve Threads 16.00; Metricool 497748484 ve 497748509.
