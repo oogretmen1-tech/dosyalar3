@@ -39,3 +39,8 @@ Klasörü kopyala, içinde çalıştır (python3, playwright, pillow, fonttools,
 
 ## Resimler
 Resim gerekiyorsa işe başlar başlamaz promptları Hasan'a gönder: kapak, iki metin sahnesi, altı nesnelik siyah beyaz boyama tablosu, el işi maskesi. İngilizce, tek parça, canlı doygun renk. Ç'nin promptları örnek: `prompt/`.
+
+## Okuma kitapçığı kalıbı (1 Ocak 2027, B sesi)
+- `kitapcik.py`: 24 sayfalık kitapçığın tamamı (`kitap.pdf`), bütün sayfalar canlı tarzda; taşma ve kutuya değme denetimi yazdırır. Öğrenci metinleri `og.json` dosyasına çıkar, harf denetimi oradan yapılır. Metni, kelimeyi, resmi ve rengi yeni sese göre değiştir.
+- Resimler `im/` klasöründe aranır: nesneler fasikül PDF'inden, sahneler `gorseller/b` klasöründen alındı.
+- `resim_canlandir2.py`: renkleri canlandırır, ten rengini korur, mavi gökyüzünü turkuaza kaydırmaz.

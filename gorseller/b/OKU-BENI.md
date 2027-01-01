@@ -24,3 +24,9 @@ Spor serisi: gorseller/harflerle-spor/OKU-BENI.md
 - bisiklet-baba.jpg : "Bisiklet" metninin resmi (Buse bisiklette, babası arkada)
 - kayikta-balik-cizme.jpg : "Kayıkta" metninin resmi (Berk ile dedesi, çizmeden çıkan balık)
 - bbb-maskesi.jpg : B el işi maskesi (kapalı dudaklar)
+
+## 1 Ocak 2027'de eklenenler (Hasan üretti, okuma kitapçığı 17)
+- kapak-kitapcik-potada-kitap.jpg : Buse ile Berk potanın filesinde kitap okuyor (kitapçık kapağı)
+- metin-bulutlar.jpg : "Bulutlar" metninin resmi (balık, kelebek, tren bulutu)
+- metin-un-bulutu.jpg : "Un Bulutu" metninin resmi (Buse, babası, kedi Tarçın, börek)
+- metin-bebek-uyumadi.jpg : "Bebek Uyumadı" metninin resmi (Berk uyuyor, Bora ayakta)
