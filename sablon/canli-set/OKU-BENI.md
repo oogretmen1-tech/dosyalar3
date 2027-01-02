@@ -24,6 +24,18 @@ Klasörü kopyala, içinde çalıştır (python3, playwright, pillow, fonttools,
 10. Fasikül en fazla 25 sayfa, matematik 3 sayfa. Hafızadaki daha yeni tarihli karar her zaman önce gelir.
 11. Kapakta tek, şaşırtıcı bir fikir; çocuklar hareketli ve neşeli; doygun renk. Kitapçığın kapak resmi fasikülünkiyle aynı olmaz: aynı çocuklar, okumayla ilgili ayrı bir sahne (Hasan, 29 Aralık 2026).
 
+## Her seste değişmeyen metin ve sayfa kuralları (Hasan, 2 Ocak 2027: kalıcı; fasikül ve okuma kitapçığı)
+Tema, kişi adları ve metinler her seste değişir; aşağıdakiler değişmez. Teslimden önce tek tek işaretle.
+1. Müfredat: önce TYMM 1. sınıf Türkçe'de o sesin temasına bak (4. Tema: tymm.meb.gov.tr/ilkokul-turkce-dersi/unite/289). O hafta yeni başlayan bir kural varsa uygula ve Hasan'a söyle.
+2. Metin: başı, olayı, sonu olan küçük bir öykü. Cümleler kısa, basit, birbirine bağlı, mantık hatasız. Söylenen her şey resimde görünür. Yalnız verilmiş harfler; betikle denetlenir.
+3. Noktalama: nokta, virgül, özel ada gelen ekte kesme. Soru işareti yalnız okuduğunu anlama sorularında. Ünlem, iki nokta, tırnak yok; değişirse hafızadaki en yeni kural geçerlidir.
+4. Büyük harf: cümle başı, özel ad, başlık. Yazma satırında büyük harf iki aralığı doldurur, üst çizgiden başlar.
+5. Satır başı: düz yazı metinde paragrafın ilk satırı içeriden başlar. Yazma sayfasında her cümle yeni satırda, soldan başlar. Kelime satır sonunda bölünmez.
+6. Yazma alanı: başlık için ortada kısa bir satır + cümle sayısı kadar satır. En uzun cümle çocuğun iri yazısıyla tek satıra sığar.
+7. Görseller canlı ve çarpıcı: canlandırılır, ten rengi bozulmaz, koyu zemin açılır; resim sayfanın üstünü boydan boya kaplar, kırpılmaz.
+8. Okuma kitapçığı da aynı özenle hazırlanır; metinleri ve kapak sahnesi fasikülünkinden farklı olur.
+Örnek uygulama: gorseller/g/OKU-BENI.md
+
 ## Paylaşım (hepsi KAYDIRMALI GÖNDERİ, Reels yok)
 - 4:5 (1080x1350), en çok 10 kare: Metricool otomatik paylaşımda 10'dan fazlasını almaz.
 - 1. kare afiş, 2-9 birer tam sayfa, 10. kare bütün sayfalar + "Kaydet, zümrene gönder".
