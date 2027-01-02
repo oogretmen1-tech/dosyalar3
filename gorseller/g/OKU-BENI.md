@@ -25,4 +25,5 @@ Nine gözlük arıyordu. Gizem masanın altına baktı. Gökay dolaba baktı. G�
 ## El işi
 Gezegen çarkı: çark döndükçe pencerede gezegen ve hece değişir. Gezegenlerin ortasına okul yazısıyla ga ge gı gi go gö gu gü yazılır.
 
-Okuma kitapçığının kapağı ayrı bir sahne olacak; promptu henüz yazılmadı.
+## Okuma kitapçığı
+- kapak-kitapcik-gezegende-kitap.jpg : G okuma kitapçığının kapağı (Gizem ile Gökay yeşil gezegende kitap okuyor, kedi yıldız yakalıyor). Yatay 4:3; yanlardan kırpılmaz, kedi ve kitaplar tam görünür.
