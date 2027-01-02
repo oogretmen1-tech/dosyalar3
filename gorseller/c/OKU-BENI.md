@@ -6,7 +6,8 @@ Tema: CİVCİV, "cik cik" (Hasan onayladı). Kız: Cemre, erkek: Can. "Civciv" y
 - metin-cik-cik.jpg, metin-buzlu-cam.jpg, metin-ceket.jpg : aynı adlı metinlerin resimleri
 - acilan-yumurta-parcalari.jpg : el işi; yumurta açılır, içinden civciv ve okunacak kelime çıkar
 - boyama-civciv-araba-ceket-cezve-cuzdan-balik.jpg : c olanlar civciv, ceket, cezve, cüzdan; olmayanlar araba, balık
-- EKSİK: el işi maskesi ve okuma kitapçığı kapağı (promptlar Hasan'a verildi ya da verilecek)
+- ccc-maskesi-c.jpg : C el işi maskesi (yumurta şapkalı); çevresindeki ince gri çizgi kesme çizgisidir
+- kapak-kitapcik-yuvada-kitap.jpg : C okuma kitapçığının kapağı; yatay 4:3, yanlardan kırpılmaz
 
 ## Metinler (resimlere göre düzeltildi; son söz Hasan'ın ön izlemesinde)
 Verilmeyen harfler: ş p h v ğ f j.
