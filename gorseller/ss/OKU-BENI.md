@@ -2,7 +2,8 @@
 
 Tema: ŞİŞE ve şişe kapakları (Hasan seçti). Kız: Şule, erkek: Barış.
 
-- kapak-sise-gemi.jpg : Ş fasikülünün kapak sahnesi (üstü başlık için boş)
+- kapak-sise-gemi-canli.jpg : Ş fasikülünün KAPAĞI, BUNU KULLAN (Hasan onayladı; yelken kırmızı beyaz, renkler canlandırılmış, yeniden canlandırma uygulanmaz; üstü başlık için boş)
+- kapak-sise-gemi.jpg : ilk hâli, yalnızca arşivde durur (sarı kırmızı yelken takım rengini andırıyor, kullanılmaz)
 - metin-sise.jpg, metin-turuncu-sal.jpg, metin-bos-sise.jpg : aynı adlı metinlerin resimleri
 - buyuk-sise.jpg : el işi; ortasına kapak yuvaları ve kelime yeri konur
 - sekiz-sise-kapagi.jpg : kapak getiremeyenler için kesilecek kapaklar, ortalarına hece yazılır
